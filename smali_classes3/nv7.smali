@@ -1,0 +1,13 @@
+.class public final Lnv7;
+.super Lpg4;
+.source "r8-map-id-27266958bb3a0ff8ac6af0c3ea3bc8f6e793c63e560793c90e5081cf836804d2"
+
+
+# instance fields
+.field public d:J
+
+.field public e:J
+
+.field public f:J
+
+.field public g:I
