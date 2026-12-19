@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="32.0dp" android:width="32.0dp" android:viewportWidth="24.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#646464" android:pathData="M0,0h24v24h-24z" android:strokeAlpha="0.0" android:fillAlpha="0.0" />
+    <path android:fillColor="@color/button_fg_color" android:pathData="M2.31,14.64 L2.19,18a0.4,0.4 0,0 0,0.6 0.36l3.08,-1.78a0.4,0.4 0,0 0,0 -0.7l-3,-1.58A0.4,0.4 0,0 0,2.31 14.64Z" />
+    <path android:fillColor="@color/button_fg_color" android:pathData="M20.35,9.9l-3,-1.58a0.4,0.4 0,0 1,0 -0.7l3.08,-1.77a0.4,0.4 0,0 1,0.6 0.36l-0.12,3.35A0.4,0.4 0,0 1,20.35 9.9Z" />
+    <path android:fillColor="#00000000" android:pathData="M4.1,17l0.23,0.45a8,8 0,0 0,5.9 3.93" android:strokeColor="@color/button_fg_color" android:strokeWidth="1.0" android:strokeLineCap="round" />
+    <path android:fillColor="#00000000" android:pathData="M19.15,7.18l-0.23,-0.45a8,8 0,0 0,-3.85 -3.38" android:strokeColor="@color/button_fg_color" android:strokeWidth="1.0" android:strokeLineCap="round" />
+    <path android:fillColor="#00000000" android:pathData="M19,15.5l-10.5,0l0,-10.5" android:strokeColor="@color/button_fg_color" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:fillColor="#00000000" android:pathData="M5,8.5l10.5,0l0,10.5" android:strokeColor="@color/button_fg_color" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" />
+</vector>
