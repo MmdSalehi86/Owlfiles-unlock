@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_context_copy_to" android:id="@id/trash_context_menu_copy_to" android:title="@string/copy_to" />
+    <item android:icon="@drawable/ic_context_put_back" android:id="@id/trash_context_menu_put_back" android:title="@string/trash_put_back" />
+    <item android:icon="@drawable/ic_context_delete" android:id="@id/trash_context_menu_delete" android:title="@string/trash_delete_immediately" />
+</menu>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageButton android:id="@id/purchase_close_button" android:background="@drawable/button_bg" android:visibility="invisible" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/ic_close" android:contentDescription="@string/shortcut_close" android:layout_marginEnd="10.0dp" android:layout_alignParentEnd="true" />
+    <ImageView android:id="@id/vip_image_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:layout_centerHorizontal="true" app:srcCompat="@drawable/ic_vip" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="30.0dp" android:text="@string/payment_completed" android:layout_below="@id/vip_image_view" android:layout_centerHorizontal="true" />
+</RelativeLayout>

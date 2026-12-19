@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_gravity="center_horizontal" android:background="@drawable/close_indicator" android:layout_width="50.0dp" android:layout_height="5.0dp" android:layout_marginTop="5.0dp" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:layout_marginBottom="40.0dp">
+        <TextView android:textAppearance="@style/TextAppearance.AppCompat.Medium" android:layout_gravity="center_horizontal" android:id="@id/time_off_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/audio_sleep_setting_text_10min" />
+        <TextView android:textAppearance="@style/TextAppearance.AppCompat.Medium" android:layout_gravity="center_horizontal" android:id="@id/time_off_20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="@string/audio_sleep_setting_text_20min" />
+        <TextView android:textAppearance="@style/TextAppearance.AppCompat.Medium" android:layout_gravity="center_horizontal" android:id="@id/time_off_30" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="@string/audio_sleep_setting_text_30min" />
+        <TextView android:textAppearance="@style/TextAppearance.AppCompat.Medium" android:layout_gravity="center_horizontal" android:id="@id/time_off_60" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="@string/audio_sleep_setting_text_60min" />
+        <TextView android:textAppearance="@style/TextAppearance.AppCompat.Medium" android:layout_gravity="center_horizontal" android:id="@id/time_off_90" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="@string/audio_sleep_setting_text_90min" />
+        <TextView android:textAppearance="@style/TextAppearance.AppCompat.Medium" android:layout_gravity="center_horizontal" android:id="@id/time_off_0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="@string/audio_sleep_setting_text_playendsong" />
+        <TextView android:textAppearance="@style/TextAppearance.AppCompat.Medium" android:layout_gravity="center_horizontal" android:id="@id/time_off_customize" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/audio_sleep_setting_text_customize" />
+    </LinearLayout>
+</LinearLayout>

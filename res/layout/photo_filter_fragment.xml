@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/filter_top_toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:layout_alignParentTop="true">
+        <TextView android:textAppearance="@style/TitleAppearance" android:textColor="@android:color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/photo_editor_filter" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/filter_recycler_view" android:layout_below="@id/filter_top_toolbar">
+        <jp.co.cyberagent.android.gpuimage.GPUImageView android:id="@id/filter_gpuimageview" android:layout_width="wrap_content" android:layout_height="wrap_content" app:gpuimage_show_loading="false" app:gpuimage_surface_type="texture_view" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/filter_recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="10.0dp" android:layout_alignParentBottom="true" />
+</RelativeLayout>

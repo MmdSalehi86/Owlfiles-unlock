@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+        <TextView android:textAppearance="@style/TitleAppearance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settings_builtin_ftpserver" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <ImageButton android:id="@id/binserv_close" android:background="@drawable/button_bg" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_close" android:contentDescription="@string/menu_close_window" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:tint="@color/menu_icon_color" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/netdiag_ping_result" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp">
+        <TableLayout android:layout_width="match_parent" android:layout_height="240.0dp">
+            <TableRow android:orientation="horizontal">
+                <TextView android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/settings_cell_title_username" android:layout_marginStart="10.0dp" />
+                <EditText android:gravity="end|center" android:id="@id/binserv_username" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:hint="anonymous" android:selectAllOnFocus="true" android:layout_weight="1.0" android:inputType="textNoSuggestions" android:textAlignment="textEnd" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+            </TableRow>
+            <TableRow android:orientation="horizontal">
+                <TextView android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="40.0dp" android:layout_marginTop="5.0dp" android:text="@string/account_password" android:layout_marginStart="10.0dp" />
+                <EditText android:gravity="end|center" android:id="@id/binserv_password" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="" android:selectAllOnFocus="true" android:layout_weight="1.0" android:inputType="textPassword" android:textAlignment="textEnd" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+            </TableRow>
+            <TableRow android:orientation="horizontal">
+                <TextView android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="40.0dp" android:layout_marginTop="5.0dp" android:text="@string/ftpserver_port" android:layout_marginStart="10.0dp" />
+                <EditText android:gravity="end|center" android:id="@id/binserv_ftp_port" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="2121" android:selectAllOnFocus="true" android:layout_weight="1.0" android:inputType="numberDecimal" android:textAlignment="textEnd" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+            </TableRow>
+            <TableRow android:orientation="horizontal">
+                <TextView android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="40.0dp" android:layout_marginTop="5.0dp" android:text="@string/httpserver_port" android:layout_marginStart="10.0dp" />
+                <EditText android:gravity="end|center" android:id="@id/binserv_http_port" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="8080" android:selectAllOnFocus="true" android:layout_weight="1.0" android:inputType="numberDecimal" android:textAlignment="textEnd" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+            </TableRow>
+            <TableRow android:orientation="horizontal" android:layout_height="wrap_content" android:layout_marginTop="5.0dp">
+                <TextView android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/settings_cell_title_hostadditionalpath" android:layout_marginStart="10.0dp" />
+                <TextView android:gravity="end|center" android:layout_gravity="end|center" android:id="@id/binserv_server_path_lable" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Select Home Path" android:layout_weight="100.0" android:layout_marginEnd="5.0dp" />
+                <ImageButton android:layout_gravity="center" android:id="@id/binserv_change_path_button" android:background="@drawable/button_bg" android:layout_width="50.0dp" android:layout_height="50.0dp" android:src="@drawable/ic_context_edit" android:layout_weight="10.0" android:contentDescription="Select Home Path" android:layout_marginStart="0.0dp" android:layout_marginEnd="0.0dp" />
+            </TableRow>
+        </TableLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/binserv_address_view" android:paddingLeft="16.0dp" android:paddingTop="0.0dp" android:paddingRight="16.0dp" android:paddingBottom="16.0dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TableRow android:orientation="horizontal" android:layout_marginTop="10.0dp">
+                <TextView android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settings_builtin_ftpserver_url" android:layout_marginStart="10.0dp" />
+                <TextView android:gravity="end|center" android:id="@id/binserv_ftp_url" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/settings_builtin_ftpserver_not_running" android:layout_weight="1.0" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+            </TableRow>
+            <TableRow android:orientation="horizontal" android:layout_marginTop="10.0dp">
+                <TextView android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settings_builtin_webserver_url" android:layout_marginStart="10.0dp" />
+                <TextView android:gravity="end|center" android:id="@id/binserv_http_url" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/settings_builtin_ftpserver_not_running" android:layout_weight="1.0" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+            </TableRow>
+        </TableLayout>
+    </LinearLayout>
+    <Button android:textColor="@android:color/white" android:layout_gravity="center_horizontal" android:id="@id/binserv_start_stop_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:text="@string/settings_builtin_ftpserver_start" android:textAllCaps="false" />
+</LinearLayout>

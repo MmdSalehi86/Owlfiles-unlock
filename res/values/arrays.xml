@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="assume_strong_biometrics_models">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
+    </string-array>
+    <string-array name="connect_as_items">
+        <item>@string/settings_login_alert_registereduser</item>
+        <item>@string/settings_login_alert_guest</item>
+    </string-array>
+    <array name="crypto_fingerprint_fallback_prefixes" />
+    <string-array name="crypto_fingerprint_fallback_vendors">
+        <item>samsung</item>
+    </string-array>
+    <string-array name="delay_showing_prompt_models">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>Normal</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="folderlist_openwith_items">
+        <item>@string/folder_list_open_with_imageviewer</item>
+        <item>@string/localfolder_text_viewer</item>
+        <item>@string/videoplayer</item>
+        <item>@string/folder_list_open_with_otherapp</item>
+    </string-array>
+    <string-array name="hide_fingerprint_instantly_prefixes">
+        <item>SM-A50</item>
+        <item>SM-G973</item>
+        <item>SM-G975</item>
+        <item>SM-G977</item>
+        <item>SM-G770</item>
+        <item>SM-N970</item>
+        <item>SM-N971</item>
+        <item>SM-N975</item>
+        <item>SM-N976</item>
+        <item>SM-N770</item>
+        <item>SC-03L</item>
+        <item>SC-04L</item>
+        <item>SC-05L</item>
+        <item>SC-01M</item>
+        <item>SCV41</item>
+        <item>SCV42</item>
+        <item>SCV45</item>
+    </string-array>
+    <string-array name="html_open_in_items">
+        <item>@string/localfolder_text_viewer</item>
+        <item>@string/open_in_browser</item>
+    </string-array>
+    <string-array name="max_cache_keys">
+        <item>250 MB</item>
+        <item>500 MB</item>
+        <item>1 GB</item>
+        <item>2 GB</item>
+        <item>4 GB</item>
+        <item>@string/cache_max_cache_size_unlimited</item>
+    </string-array>
+    <string-array name="max_cache_values">
+        <item>250</item>
+        <item>500</item>
+        <item>1024</item>
+        <item>2048</item>
+        <item>4096</item>
+        <item>2147483647</item>
+    </string-array>
+    <string-array name="slideshow_interval_values">
+        <item>3</item>
+        <item>5</item>
+        <item>10</item>
+        <item>30</item>
+        <item>60</item>
+    </string-array>
+    <string-array name="trash_clean_type_keys">
+        <item>@string/never</item>
+        <item>@string/one_day_ago</item>
+        <item>@string/one_week_ago</item>
+        <item>@string/one_month_ago</item>
+    </string-array>
+    <string-array name="trash_clean_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+    <string-array name="video_background_keys">
+        <item>@string/never</item>
+        <item>@string/picture_in_picture</item>
+        <item>@string/only_audio</item>
+    </string-array>
+    <string-array name="video_background_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="video_gesture_double_tap_keys">
+        <item>@string/settings_gestures_disabled</item>
+        <item>@string/settings_gestures_aspect_ratio</item>
+        <item>@string/settings_gestures_play_pause</item>
+    </string-array>
+    <string-array name="video_gesture_double_tap_values">
+        <item>disabled</item>
+        <item>aspect_ratio</item>
+        <item>play_pause</item>
+    </string-array>
+    <string-array name="video_gesture_horizontal_scrub_keys">
+        <item>@string/settings_gestures_disabled</item>
+        <item>@string/settings_gestures_seek</item>
+        <item>@string/settings_gestures_fastforward</item>
+    </string-array>
+    <string-array name="video_gesture_horizontal_scrub_values">
+        <item>disabled</item>
+        <item>seek</item>
+        <item>fastforward</item>
+    </string-array>
+    <string-array name="video_gesture_vertical_scrub_keys">
+        <item>@string/settings_gestures_disabled</item>
+        <item>@string/settings_gestures_volume</item>
+        <item>@string/settings_gestures_brightness</item>
+    </string-array>
+    <string-array name="video_gesture_vertical_scrub_values">
+        <item>disabled</item>
+        <item>volume</item>
+        <item>brightness</item>
+    </string-array>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/folder_picker" android:background="@color/background" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/folder_picker_navbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentStart="true">
+        <ImageButton android:id="@id/folder_picker_back_button" android:background="@drawable/button_bg" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_margin="5.0dp" android:src="@drawable/ic_back" android:contentDescription="@string/back" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:tint="@color/menu_icon_color" />
+        <TextView android:textAppearance="@style/TitleAppearance" android:id="@id/folder_picker_title_textview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/folder_picker_add_button" app:layout_constraintStart_toEndOf="@id/folder_picker_back_button" app:layout_constraintTop_toTopOf="parent" />
+        <ImageButton android:id="@id/folder_picker_add_button" android:background="@drawable/button_bg" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_margin="5.0dp" android:src="@drawable/ic_add" android:contentDescription="@string/localfolder_new_folder" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:tint="@color/menu_icon_color" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View android:id="@id/folder_picker_divider_top" android:layout_below="@id/folder_picker_navbar" android:layout_alignParentStart="true" style="@style/HorizontalDivider" />
+    <ListView android:id="@id/folder_picker_listview" android:nextFocusUp="@id/folder_picker_add_button" android:nextFocusDown="@id/folder_picker_save_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@id/folder_picker_divider_bottom" android:layout_below="@id/folder_picker_divider_top" android:layout_alignParentStart="true" />
+    <ProgressBar android:id="@id/folder_picker_loading_indicator" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    <View android:id="@id/folder_picker_divider_bottom" android:layout_above="@id/folder_picker_toolbar" android:layout_alignParentStart="true" style="@style/HorizontalDivider" />
+    <LinearLayout android:id="@id/folder_picker_toolbar" android:background="@color/toolbar_color" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_alignParentStart="true">
+        <Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <Button android:id="@id/folder_picker_cancel_button" android:nextFocusUp="@id/folder_picker_listview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" android:layout_weight="0.0" style="@style/TextButtonStyle" />
+        <Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <View style="@style/VerticalDivider" />
+        <Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <Button android:id="@id/folder_picker_save_button" android:nextFocusUp="@id/folder_picker_listview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/save" android:layout_weight="0.0" style="@style/TextButtonStyle" />
+        <Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    </LinearLayout>
+</RelativeLayout>

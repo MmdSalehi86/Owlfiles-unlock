@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@android:color/black" android:focusable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:focusedByDefault="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <uk.co.senab.photoview.HackyViewPager android:id="@id/photo_gallery_viewpager" android:background="@android:color/black" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <LinearLayout android:id="@id/reader_navbar" android:background="@color/navigation_bar_color" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:paddingStart="5.0dp" android:paddingEnd="5.0dp" android:layout_alignParentStart="true">
+        <ImageButton android:id="@id/gallery_back_button" android:background="@drawable/button_bg" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_back" android:contentDescription="@string/back" app:tint="@android:color/white" />
+        <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:gravity="start" android:layout_gravity="center" android:id="@id/reader_navbar_title_textview" android:layout_width="0.0dp" android:layout_height="wrap_content" android:lines="1" android:layout_weight="1.0" />
+        <ImageButton android:id="@id/gallery_edit_button" android:background="@drawable/button_bg" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_context_edit" android:contentDescription="@string/menu_edit" app:tint="@android:color/white" />
+        <ImageButton android:id="@id/gallery_more_button" android:background="@drawable/button_bg" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_more_actions" android:contentDescription="@string/localfolder_more" android:layout_marginStart="5.0dp" app:tint="@android:color/white" />
+    </LinearLayout>
+</RelativeLayout>

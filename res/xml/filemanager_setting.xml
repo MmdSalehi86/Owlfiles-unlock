@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen app:iconSpaceReserved="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory app:iconSpaceReserved="false" app:title="@string/settings_header_section_general">
+        <SwitchPreference android:title="@string/settings_cell_title_autogeneratethumbnail" android:key="auto_gen_thumbs" android:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreference android:title="@string/settings_cell_title_showhiddenfiles" android:key="show_hidden_files" android:defaultValue="false" app:iconSpaceReserved="false" />
+        <SwitchPreference android:title="@string/settings_show_file_extension" android:key="show_file_extension" android:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreference android:title="@string/remember_open_with" android:key="remember_open_with" android:defaultValue="false" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+    <PreferenceCategory app:iconSpaceReserved="false" app:title="@string/cache_title">
+        <ListPreference android:entries="@array/max_cache_keys" android:title="@string/cache_max_cache_size" android:key="max_cache_size" android:defaultValue="1024" android:dialogTitle="@string/cache_max_cache_size" android:entryValues="@array/max_cache_values" app:iconSpaceReserved="false" />
+        <PreferenceScreen android:title="@string/cache_clean_cache" android:key="clear_cache" app:iconSpaceReserved="false" />
+        <PreferenceScreen android:title="@string/cache_clean_thumbnail_cache" android:key="clear_thumb_cache" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+    <PreferenceCategory app:iconSpaceReserved="false" app:title="@string/nearby_nearby_receive">
+        <PreferenceScreen android:title="@string/nearby_saving_location" android:key="nearby_receive_location" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+    <PreferenceCategory app:iconSpaceReserved="false" app:title="@string/trash">
+        <ListPreference android:entries="@array/trash_clean_type_keys" android:title="@string/auto_clean_up_trash" android:key="trash_clean_type" android:defaultValue="3" android:dialogTitle="@string/auto_clean_up_trash" android:entryValues="@array/trash_clean_type_values" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+</PreferenceScreen>

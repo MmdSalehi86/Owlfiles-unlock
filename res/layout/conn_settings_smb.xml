@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/background" android:focusable="true" android:focusableInTouchMode="true" android:fitsSystemWindows="true" android:nextFocusDown="@id/conn_settings_display_name" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/new_conn_navbar" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageButton android:id="@id/conn_settings_back" android:background="@drawable/button_bg" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_back" android:layout_weight="0.0" android:contentDescription="@string/back" app:tint="@color/menu_icon_color" />
+        <TextView android:textAppearance="@style/TitleAppearance" android:gravity="center" android:layout_gravity="center" android:id="@id/conn_settings_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/new_connection" android:layout_weight="1.0" />
+        <ImageButton android:id="@id/conn_settings_save" android:background="@drawable/button_bg" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_save" android:contentDescription="@string/save" app:tint="@color/menu_icon_color" />
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TableLayout android:id="@id/conn_settings_table" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TableRow android:orientation="horizontal">
+                <TextView android:textSize="13.0sp" android:layout_marginTop="30.0dp" android:layout_marginBottom="2.0dp" android:text="@string/settings_header_section_title_connection" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+            </TableRow>
+            <TableRow android:orientation="horizontal">
+                <TextView android:textSize="16.0sp" android:padding="10.0dp" android:text="@string/settings_cell_title_displayname" />
+                <EditText android:textSize="16.0sp" android:id="@id/conn_settings_display_name" android:hint="@string/settings_cell_placeholder_optional" android:singleLine="true" android:layout_weight="1.0" android:layout_marginEnd="10.0dp" />
+            </TableRow>
+            <TableRow android:orientation="horizontal">
+                <TextView android:textSize="16.0sp" android:padding="10.0dp" android:text="@string/settings_cell_title_hostnameip" />
+                <EditText android:textSize="16.0sp" android:id="@id/conn_settings_host_name" android:hint="@string/settings_cell_placeholder_required" android:layout_weight="1.0" android:inputType="textUri" android:layout_marginEnd="10.0dp" />
+            </TableRow>
+            <TableRow android:orientation="horizontal">
+                <TextView android:textSize="16.0sp" android:padding="10.0dp" android:text="@string/settings_cell_title_hostadditionalpath" />
+                <EditText android:textSize="16.0sp" android:id="@id/conn_settings_path" android:hint="@string/settings_cell_placeholder_optional" android:singleLine="true" android:layout_weight="1.0" android:inputType="textUri" android:layout_marginEnd="10.0dp" />
+            </TableRow>
+            <TableRow android:orientation="horizontal">
+                <TextView android:textSize="16.0sp" android:padding="10.0dp" android:text="@string/settings_cell_title_port" />
+                <EditText android:textSize="16.0sp" android:id="@id/conn_settings_port" android:layout_width="100.0dp" android:layout_height="wrap_content" android:hint="445" />
+            </TableRow>
+            <TableRow android:orientation="horizontal">
+                <TextView android:textSize="16.0sp" android:padding="10.0dp" android:text="@string/settings_cell_title_showadminshares" />
+                <com.google.android.material.switchmaterial.SwitchMaterial android:layout_gravity="start" android:id="@id/conn_settings_show_admin_shares" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </TableRow>
+            <TableRow android:orientation="horizontal">
+                <TextView android:textSize="13.0sp" android:layout_marginTop="30.0dp" android:layout_marginBottom="2.0dp" android:text="@string/settings_header_section_title_connectas" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+            </TableRow>
+            <TableRow android:orientation="horizontal">
+                <TextView android:textSize="16.0sp" android:padding="10.0dp" android:text="@string/settings_cell_title_username" />
+                <EditText android:textSize="16.0sp" android:id="@id/conn_settings_username" android:hint="@string/settings_cell_placeholder_optional" android:singleLine="true" android:layout_weight="1.0" android:layout_marginEnd="10.0dp" />
+            </TableRow>
+            <TableRow android:orientation="horizontal">
+                <TextView android:textSize="16.0sp" android:padding="10.0dp" android:text="@string/settings_cell_title_password" />
+                <EditText android:textSize="16.0sp" android:id="@id/conn_settings_password" android:hint="@string/settings_cell_placeholder_optional" android:singleLine="true" android:layout_weight="1.0" android:inputType="textPassword" android:layout_marginEnd="10.0dp" />
+            </TableRow>
+            <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="16.0sp" android:padding="10.0dp" android:text="@string/settings_username_prompt" android:lines="3" />
+            </TableLayout>
+            <TableLayout android:id="@id/conn_settings_table_scan" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="200.0dp" />
+        </TableLayout>
+    </ScrollView>
+</LinearLayout>

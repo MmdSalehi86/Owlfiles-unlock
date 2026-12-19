@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/reader_navbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:layout_alignParentTop="true" android:layout_alignParentStart="true">
+        <ImageButton android:id="@id/reader_navbar_back_button" android:background="@drawable/button_bg" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_back" android:layout_weight="0.0" android:contentDescription="@string/back" app:tint="@color/menu_icon_color" />
+        <TextView android:textAppearance="@style/TitleAppearance" android:gravity="start" android:layout_gravity="center" android:id="@id/reader_navbar_title_textview" android:layout_width="match_parent" android:layout_height="wrap_content" android:lines="1" android:layout_weight="1.0" android:layout_marginStart="5.0dp" android:layout_marginEnd="5.0dp" />
+        <ImageButton android:id="@id/reader_navbar_edit_button" android:background="@drawable/button_bg" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_context_edit" android:contentDescription="@string/menu_edit" app:tint="@color/menu_icon_color" />
+        <ImageButton android:id="@id/reader_navbar_more_button" android:background="@drawable/button_bg" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_more_actions" android:contentDescription="@string/localfolder_more" android:layout_marginStart="5.0dp" app:tint="@color/menu_icon_color" />
+    </LinearLayout>
+    <View android:id="@id/reader_navbar_divider_top" android:layout_below="@id/reader_navbar" android:layout_alignParentStart="true" style="@style/HorizontalDivider" />
+    <ScrollView android:id="@id/reader_scrollview" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/reader_navbar_divider_top" android:layout_alignParentBottom="true" android:layout_alignParentStart="true">
+        <EditText android:textSize="16.0sp" android:gravity="start|top" android:id="@id/reader_edittext" android:background="@android:color/transparent" android:focusable="false" android:focusableInTouchMode="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginRight="4.0dp" android:minHeight="400.0dp" android:inputType="textMultiLine" />
+    </ScrollView>
+    <ProgressBar android:id="@id/reader_progress" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+</RelativeLayout>

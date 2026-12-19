@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/background" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/login_linearLayout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_alignParentTop="true">
+        <ImageButton android:layout_gravity="end" android:id="@id/login_back" android:background="@drawable/button_bg" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginTop="5.0dp" android:src="@drawable/ic_close" android:contentDescription="@string/shortcut_close" android:layout_marginEnd="20.0dp" app:tint="@color/menu_icon_color" />
+        <LinearLayout android:orientation="vertical" android:id="@id/login_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+            <ImageView android:layout_gravity="center_horizontal" android:layout_width="70.0dp" android:layout_height="70.0dp" android:src="@drawable/owlfile_logo" />
+            <TextView android:textSize="28.0sp" android:textStyle="bold" android:textColor="@color/title_color" android:gravity="center_horizontal" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app_display_name" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/login_signinapple" android:background="@drawable/rounded_stroke_button" android:layout_width="280.0dp" android:layout_height="40.0dp" android:layout_marginTop="40.0dp" android:layout_marginBottom="5.0dp">
+            <ImageView android:layout_width="32.0dp" android:layout_height="32.0dp" app:srcCompat="@drawable/ic_apple_logo" />
+            <TextView android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/account_login_with_apple" android:layout_marginStart="5.0dp" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/login_signingoogle" android:background="@drawable/rounded_stroke_button" android:layout_width="280.0dp" android:layout_height="40.0dp" android:layout_marginBottom="5.0dp">
+            <ImageView android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/google_logo" />
+            <TextView android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/account_login_with_google" android:layout_marginStart="5.0dp" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/login_signinweixin" android:background="@drawable/rounded_stroke_button" android:layout_width="280.0dp" android:layout_height="40.0dp" android:layout_marginBottom="5.0dp">
+            <ImageView android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/ic_wechat" />
+            <TextView android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/account_sign_in_with_wechat" android:layout_marginStart="5.0dp" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/login_signinqrcode" android:background="@drawable/rounded_stroke_button" android:layout_width="280.0dp" android:layout_height="40.0dp" android:layout_marginBottom="5.0dp">
+            <ImageView android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/ic_qrcode_orange" />
+            <TextView android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/account_sign_in_qrcode" android:layout_marginStart="5.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textColor="@color/secondary_text_color" android:id="@id/login_privacy_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:text="@string/privacy_policy" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    <ProgressBar android:id="@id/login_loading" android:layout_width="80.0dp" android:layout_height="80.0dp" android:layout_centerInParent="true" />
+</RelativeLayout>

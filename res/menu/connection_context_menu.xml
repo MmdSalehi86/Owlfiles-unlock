@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_context_edit" android:id="@id/connection_context_menu_edit" android:title="@string/edit" />
+    <item android:icon="@drawable/ic_context_duplicate" android:id="@id/connection_context_menu_duplicate" android:title="@string/folder_duplicate" />
+    <item android:icon="@drawable/ic_shortcut" android:id="@id/connection_context_menu_add_to_home" android:title="@string/menu_add_to_home" />
+    <item android:icon="@drawable/ic_qrcode" android:id="@id/connection_context_menu_share_connection" android:title="@string/share_qrcode" />
+    <item android:icon="@drawable/ic_multi_window" android:id="@id/connection_context_menu_multi_window" android:visible="false" android:title="@string/menu_new_window" />
+    <item android:icon="@drawable/ic_context_delete" android:id="@id/connection_context_menu_delete" android:title="@string/detail_delete" />
+</menu>

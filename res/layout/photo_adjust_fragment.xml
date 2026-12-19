@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/adjust_top_toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:layout_alignParentTop="true">
+        <TextView android:textAppearance="@style/TitleAppearance" android:textColor="@android:color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/photo_editor_adjust" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/adjust_wheel_frame" android:layout_below="@id/adjust_top_toolbar">
+        <jp.co.cyberagent.android.gpuimage.GPUImageView android:id="@id/adjust_gpuimageview" android:layout_width="wrap_content" android:layout_height="wrap_content" app:gpuimage_show_loading="false" app:gpuimage_surface_type="surface_view" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/adjust_wheel_frame" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_above="@id/adjust_recycler_view">
+        <include layout="@layout/scroll_wheel" />
+    </FrameLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/adjust_recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="20.0dp" android:layout_alignParentBottom="true" />
+</RelativeLayout>

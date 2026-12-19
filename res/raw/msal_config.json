@@ -1,0 +1,15 @@
+{
+  "client_id" : "3c8da8ee-824e-41f6-b859-e908bda94d8d",
+  "redirect_uri" : "msauth://com.skyjos.apps.fileexplorerfree/RN6r2zDlEVs7LBgNl%2FDNcNmNRPw%3D",
+  "broker_redirect_uri_registered": false,
+  "account_mode": "MULTIPLE",
+  "authorities" : [
+    {
+      "type": "AAD",
+      "audience": {
+        "type": "AzureADandPersonalMicrosoftAccount"
+      },
+      "default": true
+    }
+  ]
+}

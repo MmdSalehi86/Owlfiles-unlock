@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TableRow android:orientation="horizontal" android:id="@id/conn_settings_footer">
+        <TextView android:paddingLeft="10.0dp" android:paddingTop="30.0dp" android:paddingBottom="2.0dp" />
+    </TableRow>
+</TableLayout>

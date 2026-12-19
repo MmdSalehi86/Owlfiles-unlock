@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TableRow android:orientation="horizontal">
+        <TextView android:textSize="13.0sp" android:textColor="@color/primary_text_color" android:id="@id/conn_settings_table_header_title" android:paddingLeft="10.0dp" android:paddingTop="30.0dp" android:paddingRight="10.0dp" android:paddingBottom="2.0dp" />
+    </TableRow>
+    <TableRow android:background="@color/separator">
+        <TextView android:layout_height="2.0px" />
+    </TableRow>
+</TableLayout>

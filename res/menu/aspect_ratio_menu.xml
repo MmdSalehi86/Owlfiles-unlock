@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/aspect_ratio_menu_free" android:title="Free" />
+    <item android:id="@id/aspect_ratio_menu_original" android:title="Original" />
+    <item android:id="@id/aspect_ratio_menu_square" android:title="Square" />
+    <item android:id="@id/aspect_ratio_menu_2to3" android:title="2:3" />
+    <item android:id="@id/aspect_ratio_menu_3to2" android:title="3:2" />
+    <item android:id="@id/aspect_ratio_menu_3to4" android:title="3:4" />
+    <item android:id="@id/aspect_ratio_menu_4to3" android:title="4:3" />
+    <item android:id="@id/aspect_ratio_menu_4to5" android:title="4:5" />
+    <item android:id="@id/aspect_ratio_menu_5to4" android:title="5:4" />
+    <item android:id="@id/aspect_ratio_menu_5to7" android:title="5:7" />
+    <item android:id="@id/aspect_ratio_menu_7to5" android:title="7:5" />
+    <item android:id="@id/aspect_ratio_menu_9to16" android:title="9:16" />
+    <item android:id="@id/aspect_ratio_menu_16to9" android:title="16:9" />
+</menu>

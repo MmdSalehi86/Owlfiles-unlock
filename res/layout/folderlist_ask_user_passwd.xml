@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@android:color/holo_red_light" android:id="@id/account_dialog_error" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+    <EditText android:textAppearance="?android:textAppearanceSmall" android:gravity="fill_horizontal" android:id="@id/dialog_text_input1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:scrollHorizontally="true" android:singleLine="true" android:inputType="text" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+    <EditText android:textAppearance="?android:textAppearanceSmall" android:gravity="fill_horizontal" android:id="@id/dialog_text_input2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:scrollHorizontally="true" android:singleLine="true" android:inputType="text" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+    <CheckBox android:enabled="true" android:textSize="12.0sp" android:id="@id/folderlist_remember_passwd" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:checked="true" android:text="@string/serverfolder_remember_account" />
+</LinearLayout>

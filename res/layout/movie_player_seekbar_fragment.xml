@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingBottom="30.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textAppearance="@style/TitleAppearance" android:id="@id/player_seekbar_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/menu_font_size" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageButton android:id="@id/player_seekbar_close_button" android:layout_width="50.0dp" android:layout_height="50.0dp" android:src="@drawable/ic_close" android:contentDescription="@string/shortcut_close" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="?android:actionButtonStyle" />
+    <TextView android:id="@id/player_seekbar_textview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="50" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/player_seekbar_title" />
+    <SeekBar android:id="@id/player_seekbar_seekbar" android:layout_width="300.0dp" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:focusedByDefault="true" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/player_seekbar_textview" />
+</androidx.constraintlayout.widget.ConstraintLayout>

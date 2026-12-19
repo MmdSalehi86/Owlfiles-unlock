@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar android:id="@id/favorites_topbar" android:layout_width="match_parent" android:layout_height="?actionBarSize">
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/favorites_topbar_contentview" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textAppearance="@style/TitleAppearance" android:id="@id/favorites_title_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/favorites" />
+            <info.hoang8f.android.segmented.SegmentedGroup android:orientation="horizontal" android:id="@id/segmented_group" android:layout_width="wrap_content" android:layout_height="wrap_content" app:sc_tint_color="@color/color_accent">
+                <RadioButton android:id="@id/recents_radiobutton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/recents" style="@style/RadioButton" />
+                <RadioButton android:id="@id/favorites_radiobutton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/favorites" style="@style/RadioButton" />
+            </info.hoang8f.android.segmented.SegmentedGroup>
+        </LinearLayout>
+    </androidx.appcompat.widget.Toolbar>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/favorites_contentview" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" android:headerDividersEnabled="true" android:footerDividersEnabled="true" />
+</LinearLayout>

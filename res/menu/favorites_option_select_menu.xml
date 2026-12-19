@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_context_select_all" android:id="@id/favorites_menu_selectall" android:title="@string/select_all" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_context_copy_to" android:id="@id/favorites_menu_copy_to" android:title="@string/copy_to" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_more_actions" android:title="@string/localfolder_more" app:showAsAction="always">
+        <menu>
+            <item android:id="@id/favorites_menu_remove_items" android:title="@string/remove_from_favorites" />
+            <item android:icon="@drawable/ic_context_delete" android:id="@id/favorites_menu_delete" android:title="@string/folder_delete" />
+        </menu>
+    </item>
+</menu>

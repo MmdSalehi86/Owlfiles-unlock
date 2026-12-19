@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_context_backup" android:id="@id/camera_roll_context_menu_backup" android:title="@string/menu_start_backup" />
+    <item android:icon="@drawable/ic_context_settings" android:id="@id/camera_roll_context_menu_backup_settings" android:title="@string/photo_library_backup_settings" />
+    <item android:icon="@drawable/ic_context_copy_to" android:id="@id/camera_roll_context_menu_copy_to" android:title="@string/copy_to" />
+    <item android:icon="@drawable/ic_context_rename" android:id="@id/camera_roll_context_menu_rename" android:title="@string/localfolder_rename" />
+    <item android:icon="@drawable/ic_star_skeleton" android:id="@id/camera_roll_context_menu_favorite" android:title="@string/add_to_favorites" />
+</menu>

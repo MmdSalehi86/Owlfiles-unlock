@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/delacc_toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:layout_alignParentTop="true" android:layout_alignParentStart="true">
+        <TextView android:textAppearance="@style/TitleAppearance" android:id="@id/delacc_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/account_delete_account" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <ImageButton android:id="@id/delacc_close_button" android:background="@drawable/button_bg" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_close" android:contentDescription="@string/menu_close_window" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:tint="@color/menu_icon_color" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/delacc_linearLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/delacc_toolbar">
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="@color/secondary_text_color" android:id="@id/delacc_prompt1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:text="@string/account_delete_prompt" />
+        <TextView android:textSize="20.0sp" android:textColor="@android:color/holo_red_dark" android:layout_gravity="center_horizontal" android:id="@id/delacc_countdown" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:text="10" />
+        <Button android:enabled="false" android:textColor="@android:color/white" android:layout_gravity="center_horizontal" android:id="@id/delacc_reset" android:layout_width="300.0dp" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:text="@string/account_delete_account" android:textAllCaps="false" android:backgroundTint="@android:color/holo_red_dark" />
+    </LinearLayout>
+    <ProgressBar android:id="@id/delacc_loading" android:layout_width="80.0dp" android:layout_height="80.0dp" android:layout_centerInParent="true" />
+</RelativeLayout>

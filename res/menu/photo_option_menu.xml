@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_slideshow" android:id="@id/photo_menu_slideshow" android:title="@string/settings_slideshow" />
+    <item android:icon="@drawable/ic_context_download" android:id="@id/photo_menu_save" android:title="@string/menu_save_to_camera_roll" />
+    <item android:icon="@drawable/ic_context_share" android:id="@id/photo_menu_share" android:title="@string/menu_share" />
+    <item android:icon="@drawable/ic_context_open_with" android:id="@id/photo_menu_open_with" android:title="@string/menu_open_with" />
+    <item android:icon="@drawable/ic_context_delete" android:id="@id/photo_menu_delete" android:title="@string/detail_delete" />
+</menu>

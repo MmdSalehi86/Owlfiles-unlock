@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_star_skeleton" android:id="@id/quickaccess_context_menu_remove" android:title="@string/remove_from_favorites" />
+    <item android:icon="@drawable/ic_shortcut" android:id="@id/quickaccess_context_menu_add_to_home" android:title="@string/menu_add_to_home" />
+    <item android:icon="@drawable/ic_multi_window" android:id="@id/quickaccess_context_menu_multi_window" android:visible="false" android:title="@string/menu_new_window" />
+</menu>

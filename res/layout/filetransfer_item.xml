@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/filetransfer_item_icon" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/filetransfer_item_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="5.0dp" android:layout_toStartOf="@id/filetransfer_item_context_button" android:layout_toEndOf="@id/filetransfer_item_icon">
+        <TextView android:textAppearance="@style/ListItemText" android:gravity="start" android:layout_gravity="top" android:id="@id/filetransfer_item_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:maxLines="2" android:minLines="1" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/filetransfer_item_from_serverinfo_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" />
+            <TextView android:textAppearance="@style/ListItemTextSecondary" android:layout_gravity="center_vertical" android:id="@id/filetransfer_item_from_serverinfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/filetransfer_item_to_serverinfo_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" />
+            <TextView android:textAppearance="@style/ListItemTextSecondary" android:layout_gravity="center_vertical" android:id="@id/filetransfer_item_to_serverinfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" />
+        </LinearLayout>
+        <ProgressBar android:id="@id/filetransfer_item_progressbar" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:layout_marginBottom="2.0dp" android:max="100" android:progress="0" style="@style/Widget.AppCompat.ProgressBar.Horizontal" />
+        <TextView android:textAppearance="@style/ListItemTextSecondary" android:layout_gravity="center_vertical" android:id="@id/filetransfer_item_detail" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="3" />
+    </LinearLayout>
+    <ImageButton android:id="@id/filetransfer_item_context_button" android:background="@drawable/button_bg" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginBottom="10.0dp" android:src="@drawable/ic_more_actions" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+</RelativeLayout>

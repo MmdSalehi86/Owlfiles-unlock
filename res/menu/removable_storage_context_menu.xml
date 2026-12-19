@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_context_eject" android:id="@id/removable_storage_context_eject" android:title="@string/menu_eject_disk" />
+</menu>

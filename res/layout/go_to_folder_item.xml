@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/goto_folder_item_imageview" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginStart="10.0dp" />
+    <TextView android:textAppearance="@style/ListItemText" android:layout_gravity="center_vertical" android:id="@id/goto_folder_item_label" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="5.0dp" />
+</LinearLayout>

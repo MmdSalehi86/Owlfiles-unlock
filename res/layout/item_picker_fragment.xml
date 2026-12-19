@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/item_picker_toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp">
+        <View android:layout_gravity="center_horizontal" android:background="@drawable/close_indicator" android:layout_width="50.0dp" android:layout_height="5.0dp" android:layout_marginBottom="5.0dp" />
+        <TextView android:textColor="@color/text_color_primary" android:layout_gravity="center" android:id="@id/item_picker_title" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <ListView android:id="@id/item_picker_listview" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/item_picker_toolbar" android:nestedScrollingEnabled="true" />
+</RelativeLayout>

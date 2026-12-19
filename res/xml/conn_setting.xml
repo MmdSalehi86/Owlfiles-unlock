@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen app:iconSpaceReserved="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <SwitchPreference android:title="@string/settings_cell_title_enablediscovery" android:key="network_discovery" android:defaultValue="true" app:iconSpaceReserved="false" app:summary="@string/settings_network_discovery_summary" />
+    <SwitchPreference android:title="@string/settings_auto_sync_connection" android:key="sync_connections" android:defaultValue="false" app:iconSpaceReserved="false" app:summary="@string/auto_sync_connection_description" />
+</PreferenceScreen>

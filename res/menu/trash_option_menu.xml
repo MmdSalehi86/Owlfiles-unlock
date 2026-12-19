@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_sort" android:title="@string/menu_sort" app:showAsAction="ifRoom">
+        <menu>
+            <group android:id="@id/folderlist_view_group">
+                <item android:icon="@drawable/ic_grid" android:id="@id/folderlist_menu_grid_view" android:title="@string/menu_grid_view" />
+                <item android:icon="@drawable/ic_list" android:id="@id/folderlist_menu_list_view" android:title="@string/menu_list_view" />
+            </group>
+            <group android:id="@id/folderlist_sort_group">
+                <item android:icon="@drawable/ic_blank" android:id="@id/folderlist_menu_sort_name" android:title="@string/sort_name" />
+                <item android:icon="@drawable/ic_blank" android:id="@id/folderlist_menu_sort_date" android:title="@string/sort_date" />
+                <item android:icon="@drawable/ic_blank" android:id="@id/folderlist_menu_sort_size" android:title="@string/sort_size" />
+                <item android:icon="@drawable/ic_blank" android:id="@id/folderlist_menu_sort_type" android:title="@string/sort_type" />
+            </group>
+            <item android:icon="@drawable/ic_blank" android:id="@id/folderlist_menu_folder_first" android:title="@string/sort_folder_first" />
+        </menu>
+    </item>
+    <item android:icon="@drawable/ic_more_actions" android:id="@id/folderlist_menu_more" android:title="@string/localfolder_more" app:showAsAction="ifRoom">
+        <menu>
+            <item android:icon="@drawable/ic_context_select" android:id="@id/folderlist_menu_select" android:title="@string/select" />
+            <item android:icon="@drawable/ic_context_delete" android:id="@id/folderlist_menu_empty_trash" android:title="@string/empty_trash" />
+        </menu>
+    </item>
+</menu>

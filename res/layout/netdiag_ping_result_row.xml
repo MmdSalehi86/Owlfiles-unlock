@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@android:color/holo_green_light" android:layout_gravity="center_vertical" android:id="@id/netdiag_ping_result_row_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/circle_symbol" />
+    <TextView android:id="@id/netdiag_ping_result_row_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:text="Response from 103.235.46.3 : time=120 ms" android:maxLines="2" />
+</LinearLayout>

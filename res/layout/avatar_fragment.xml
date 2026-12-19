@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yalantis.ucrop.view.UCropView android:id="@id/avatar_crop_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ImageButton android:id="@id/avatar_close_button" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginTop="10.0dp" android:src="@drawable/ic_close" android:layout_marginStart="10.0dp" android:layout_alignParentStart="true" app:tint="@android:color/white" style="@style/Widget.AppCompat.Button.Borderless.Colored" />
+    <ImageButton android:id="@id/avatar_save_button" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginTop="10.0dp" android:src="@drawable/ic_checkmark" android:layout_marginEnd="10.0dp" android:layout_alignParentEnd="true" app:tint="@android:color/white" style="@style/Widget.AppCompat.Button.Borderless.Colored" />
+</RelativeLayout>

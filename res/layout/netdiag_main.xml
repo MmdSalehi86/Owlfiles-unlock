@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/netdiag_parent" android:background="@color/background" android:visibility="visible" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:id="@id/scrollView1" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="true" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/netdiag_linearLayout" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="0.0dp">
+                <ImageButton android:layout_gravity="center_vertical" android:id="@id/netdiag_back" android:background="@drawable/button_bg" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_back" android:contentDescription="@string/back" />
+                <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/primary_text_color" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/network_tools" />
+                <android.widget.Space android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                <Button android:textColor="@android:color/white" android:id="@id/netdiag_cancel_button" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="45.0dp" android:text="@string/cancel" android:textAllCaps="false" android:layout_marginEnd="10.0dp" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:paddingLeft="16.0dp" android:paddingTop="0.0dp" android:paddingRight="16.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:id="@id/netdiag_dummy" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="0.0px" android:layout_height="0.0px" />
+                <com.google.android.material.textfield.TextInputLayout android:id="@id/to_text_input_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <EditText android:id="@id/editIpAddress" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/netdiag_hint_ip_address" android:inputType="textNoSuggestions" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textAppearance="@style/ListItemTextSecondary" android:id="@id/netdiag_recent_label" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:layout_marginBottom="2.0dp" android:text="@string/netdiag_recent_hosts" />
+                    <HorizontalScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="true">
+                        <LinearLayout android:orientation="horizontal" android:id="@id/netdiag_recent_container" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    </HorizontalScrollView>
+                </LinearLayout>
+                <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dp">
+                    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <Button android:textColor="@android:color/white" android:layout_gravity="center_vertical" android:id="@id/netdiag_ping_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/netdiag_ping" android:textAllCaps="false" />
+                        <Button android:textColor="@android:color/white" android:id="@id/netdiag_port_scan_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/netdiag_port_scan" android:textAllCaps="false" android:layout_marginStart="10.0dp" />
+                    </LinearLayout>
+                    <Button android:textColor="@android:color/white" android:layout_gravity="center_horizontal" android:id="@id/netdiag_subnet_devices_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/netdiag_subnet" android:textAllCaps="false" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/netdiag_ping_result" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp">
+                    <TableLayout android:id="@id/netdiag_ping_info" android:layout_width="match_parent" android:layout_height="240.0dp">
+                        <TableRow android:orientation="horizontal">
+                            <ImageView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_network_target_host" />
+                            <TextView android:textColor="@color/primary_text_color" android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/netdiag_target_host" android:layout_marginStart="10.0dp" />
+                            <TextView android:textColor="@color/primary_text_color" android:gravity="end|center" android:id="@id/netdiag_target_host_value" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="" android:layout_weight="1.0" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+                        </TableRow>
+                        <TableRow android:orientation="horizontal">
+                            <ImageView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_network_ip" />
+                            <TextView android:textColor="@color/primary_text_color" android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/netdiag_device_ip" android:layout_marginStart="10.0dp" />
+                            <TextView android:textColor="@color/primary_text_color" android:gravity="end|center" android:id="@id/netdiag_device_ip_value" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="" android:layout_weight="1.0" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+                        </TableRow>
+                        <TableRow android:orientation="horizontal">
+                            <ImageView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_network_average_ping" />
+                            <TextView android:textColor="@color/primary_text_color" android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/netdiag_average_ping" android:layout_marginStart="10.0dp" />
+                            <TextView android:textColor="@color/primary_text_color" android:gravity="end|center" android:id="@id/netdiag_average_ping_value" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="" android:layout_weight="1.0" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+                        </TableRow>
+                        <TableRow android:orientation="horizontal">
+                            <ImageView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_network_min_ping" />
+                            <TextView android:textColor="@color/primary_text_color" android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/netdiag_min_ping" android:layout_marginStart="10.0dp" />
+                            <TextView android:textColor="@color/primary_text_color" android:gravity="end|center" android:id="@id/netdiag_min_ping_value" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="" android:layout_weight="1.0" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+                        </TableRow>
+                        <TableRow android:orientation="horizontal">
+                            <ImageView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_network_max_ping" />
+                            <TextView android:textColor="@color/primary_text_color" android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/netdiag_max_ping" android:layout_marginStart="10.0dp" />
+                            <TextView android:textColor="@color/primary_text_color" android:gravity="end|center" android:id="@id/netdiag_max_ping_value" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="" android:layout_weight="1.0" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+                        </TableRow>
+                        <TableRow android:orientation="horizontal">
+                            <ImageView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_network_packet_loss" />
+                            <TextView android:textColor="@color/primary_text_color" android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/netdiag_packet_loss" android:layout_marginStart="10.0dp" />
+                            <TextView android:textColor="@color/primary_text_color" android:gravity="end|center" android:id="@id/netdiag_packet_loss_value" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="" android:layout_weight="1.0" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+                        </TableRow>
+                    </TableLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <TextView android:textAppearance="@style/ListItemTextSecondary" android:id="@id/netdiag_ping_response_label" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="2.0dp" android:text="@string/netdiag_ping_response" />
+                        <TableLayout android:id="@id/netdiag_ping_response_table" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/netdiag_port_scan_result" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TableLayout android:id="@id/netdiag_port_scan_table" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/netdiag_subnet_result" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TableLayout android:id="@id/netdiag_subnet_table" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

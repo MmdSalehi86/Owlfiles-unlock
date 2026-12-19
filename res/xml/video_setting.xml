@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen app:iconSpaceReserved="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory app:iconSpaceReserved="false" app:title="@string/settings_header_section_general">
+        <SwitchPreference android:title="@string/settings_cell_title_continue_playback" android:key="resume_playback" android:defaultValue="false" app:iconSpaceReserved="false" />
+        <SwitchPreference android:title="@string/settings_auto_load_subtitle" android:key="auto_load_subtitle" android:defaultValue="false" app:iconSpaceReserved="false" />
+        <SwitchPreference android:title="@string/settings_auto_hide_control" android:key="auto_hide_control" android:defaultValue="true" app:iconSpaceReserved="false" />
+        <ListPreference android:entries="@array/video_background_keys" android:title="@string/settings_video_playback_in_background" android:key="video_background_mode" android:defaultValue="1" android:dialogTitle="@string/settings_video_playback_in_background" android:entryValues="@array/video_background_values" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+    <PreferenceCategory app:iconSpaceReserved="false" app:title="@string/settings_gestures">
+        <ListPreference android:entries="@array/video_gesture_double_tap_keys" android:title="@string/settings_gestures_double_tap" android:key="video_gesture_double_tap" android:defaultValue="play_pause" android:entryValues="@array/video_gesture_double_tap_values" app:iconSpaceReserved="false" />
+        <ListPreference android:entries="@array/video_gesture_vertical_scrub_keys" android:title="@string/settings_gestures_scrub_on_lef_side" android:key="video_gesture_left_vertical_scrub" android:defaultValue="disabled" android:entryValues="@array/video_gesture_vertical_scrub_values" app:iconSpaceReserved="false" />
+        <ListPreference android:entries="@array/video_gesture_vertical_scrub_keys" android:title="@string/settings_gestures_scrub_on_right_side" android:key="video_gesture_right_vertical_scrub" android:defaultValue="disabled" android:entryValues="@array/video_gesture_vertical_scrub_values" app:iconSpaceReserved="false" />
+        <ListPreference android:entries="@array/video_gesture_horizontal_scrub_keys" android:title="@string/settings_gestures_scrub_horizontally" android:key="video_gesture_horizontal_scrub" android:defaultValue="seek" android:entryValues="@array/video_gesture_horizontal_scrub_values" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+    <PreferenceCategory app:iconSpaceReserved="false">
+        <SwitchPreference android:title="@string/settings_use_external_player" android:key="use_external_player" android:defaultValue="false" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+</PreferenceScreen>

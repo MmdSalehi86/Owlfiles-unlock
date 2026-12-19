@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen app:iconSpaceReserved="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory app:iconSpaceReserved="false" app:title="@string/settings_slideshow">
+        <PreferenceScreen android:title="@string/slideshow_settings" android:key="slideshow_settings" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+    <PreferenceCategory app:iconSpaceReserved="false" app:title="@string/toolbox_camera">
+        <PreferenceScreen android:title="@string/settings_output_location" android:key="camera_output_location" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+</PreferenceScreen>

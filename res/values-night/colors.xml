@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">@android:color/black</color>
+    <color name="button_fg_color">#e2e1e5</color>
+    <color name="button_pressed_color">#b9b9bb</color>
+    <color name="color_accent">#1976d2</color>
+    <color name="color_primary">#1768b8</color>
+    <color name="color_primary_dark">#155ba1</color>
+    <color name="menu_icon_color">#a4a2a2</color>
+    <color name="primary_text_color">@android:color/primary_text_dark</color>
+    <color name="secondary_text_color">@android:color/secondary_text_dark</color>
+    <color name="separator">#2a2a2a</color>
+    <color name="toolbar_color">@android:color/black</color>
+</resources>

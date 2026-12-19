@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/background" android:focusable="true" android:focusableInTouchMode="true" android:nextFocusDown="@id/conn_settings_display_name" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/new_conn_navbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp">
+        <ImageButton android:id="@id/conn_settings_back" android:background="@drawable/button_bg" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_back" android:contentDescription="@string/back" app:tint="@color/menu_icon_color" />
+        <TextView android:textAppearance="@style/TitleAppearance" android:gravity="center" android:layout_gravity="center" android:id="@id/conn_settings_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/new_connection" android:layout_weight="1.0" />
+        <ImageButton android:id="@id/conn_settings_save" android:background="@drawable/button_bg" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_save" android:contentDescription="@string/save" app:tint="@color/menu_icon_color" />
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TableLayout android:id="@id/conn_settings_table" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TableRow android:orientation="horizontal">
+                <TextView android:textSize="13.0sp" android:layout_marginTop="30.0dp" android:layout_marginBottom="2.0dp" android:text="@string/settings_header_section_title_connection" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+            </TableRow>
+            <TableRow android:orientation="horizontal">
+                <TextView android:textSize="16.0sp" android:padding="10.0dp" android:text="@string/settings_cell_title_displayname" />
+                <EditText android:textSize="16.0sp" android:id="@id/conn_settings_display_name" android:hint="@string/settings_cell_placeholder_optional" android:singleLine="true" android:layout_weight="1.0" android:layout_marginEnd="10.0dp" />
+            </TableRow>
+            <TableRow android:orientation="horizontal">
+                <TextView android:textSize="16.0sp" android:padding="10.0dp" android:text="@string/settings_cell_title_hostnameip" />
+                <EditText android:textSize="16.0sp" android:id="@id/conn_settings_host_name" android:hint="@string/settings_cell_placeholder_required" android:singleLine="true" android:layout_weight="1.0" android:inputType="textUri" android:layout_marginEnd="10.0dp" />
+            </TableRow>
+            <TableRow android:orientation="horizontal">
+                <TextView android:textSize="16.0sp" android:padding="10.0dp" android:text="@string/settings_cell_title_hostadditionalpath" />
+                <EditText android:textSize="16.0sp" android:id="@id/conn_settings_path" android:hint="@string/settings_cell_placeholder_optional" android:singleLine="true" android:layout_weight="1.0" android:inputType="textUri" android:layout_marginEnd="10.0dp" />
+            </TableRow>
+            <TableRow android:orientation="horizontal">
+                <TextView android:textSize="16.0sp" android:padding="10.0dp" android:text="@string/settings_cell_title_port" />
+                <EditText android:textSize="16.0sp" android:id="@id/conn_settings_port" android:hint="21" android:singleLine="true" android:layout_weight="1.0" android:layout_marginEnd="10.0dp" />
+            </TableRow>
+            <TableRow android:orientation="horizontal">
+                <TextView android:textSize="16.0sp" android:padding="10.0dp" android:text="@string/settings_transfer_mode" />
+                <info.hoang8f.android.segmented.SegmentedGroup android:orientation="horizontal" android:id="@id/settings_transfer_segmentedgroup" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:layout_marginEnd="10.0dp" app:sc_tint_color="@color/color_accent">
+                    <RadioButton android:id="@id/conn_settings_transfer_active" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settings_ftp_active" style="@style/RadioButton" />
+                    <RadioButton android:id="@id/conn_settings_transfer_passive" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/settings_ftp_passive" style="@style/RadioButton" />
+                </info.hoang8f.android.segmented.SegmentedGroup>
+            </TableRow>
+            <TableRow android:orientation="horizontal">
+                <TextView android:textSize="16.0sp" android:padding="10.0dp" android:text="@string/settings_ftp_protocol" />
+                <TextView android:id="@id/conn_settings_ftp_protocol" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settings_ftp_plain_ftp" style="@style/TextButtonStyle" />
+            </TableRow>
+            <TableRow android:orientation="horizontal">
+                <TextView android:textSize="16.0sp" android:padding="10.0dp" android:text="@string/conn_settings_charset" />
+                <TextView android:id="@id/conn_settings_server_charset" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="UTF-8" style="@style/TextButtonStyle" />
+            </TableRow>
+            <TableRow android:orientation="horizontal">
+                <TextView android:textSize="16.0sp" android:padding="10.0dp" android:text="TLS" />
+                <info.hoang8f.android.segmented.SegmentedGroup android:orientation="horizontal" android:id="@id/settings_tls_segmentedgroup" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:layout_marginEnd="10.0dp" app:sc_tint_color="@color/color_accent">
+                    <RadioButton android:id="@id/conn_settings_tls_1_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1.2" style="@style/RadioButton" />
+                    <RadioButton android:id="@id/conn_settings_tls_1_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="1.3" style="@style/RadioButton" />
+                </info.hoang8f.android.segmented.SegmentedGroup>
+            </TableRow>
+            <TableRow android:orientation="horizontal">
+                <TextView android:textSize="13.0sp" android:layout_marginTop="30.0dp" android:layout_marginBottom="2.0dp" android:text="@string/settings_header_section_title_connectas" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+            </TableRow>
+            <TableRow android:orientation="horizontal">
+                <TextView android:textSize="16.0sp" android:padding="10.0dp" android:text="@string/settings_cell_title_username" />
+                <EditText android:textSize="16.0sp" android:id="@id/conn_settings_username" android:hint="@string/settings_cell_placeholder_optional" android:singleLine="true" android:layout_weight="1.0" android:layout_marginEnd="10.0dp" />
+            </TableRow>
+            <TableRow android:orientation="horizontal">
+                <TextView android:textSize="16.0sp" android:padding="10.0dp" android:text="@string/settings_cell_title_password" />
+                <EditText android:textSize="16.0sp" android:id="@id/conn_settings_password" android:hint="@string/settings_cell_placeholder_optional" android:singleLine="true" android:layout_weight="1.0" android:inputType="textPassword" android:layout_marginEnd="10.0dp" />
+            </TableRow>
+            <TableLayout android:id="@id/conn_settings_table_scan" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:layout_marginBottom="200.0dp" />
+        </TableLayout>
+    </ScrollView>
+</LinearLayout>

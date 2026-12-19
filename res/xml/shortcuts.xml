@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:icon="@drawable/ic_recents_tab_skeleton" android:shortcutId="shortcut_show_recents" android:shortcutShortLabel="@string/recents" android:shortcutLongLabel="@string/recents">
+        <intent android:targetPackage="com.skyjos.apps.fileexplorerfree" android:action="com.skyjos.fileexplorer.SHOW_RECENTS" android:targetClass="com.skyjos.fileexplorer.ui.MainActivity" />
+    </shortcut>
+    <shortcut android:icon="@drawable/ic_favorites_skeleton" android:shortcutId="shortcut_show_favorites" android:shortcutShortLabel="@string/favorites" android:shortcutLongLabel="@string/favorites">
+        <intent android:targetPackage="com.skyjos.apps.fileexplorerfree" android:action="com.skyjos.fileexplorer.SHOW_FAVORITES" android:targetClass="com.skyjos.fileexplorer.ui.MainActivity" />
+    </shortcut>
+</shortcuts>

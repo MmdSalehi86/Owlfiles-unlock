@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/background" android:layout_width="match_parent" android:layout_height="match_parent" android:minWidth="350.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar android:layout_width="match_parent" android:layout_height="?actionBarSize">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textAppearance="@style/TitleAppearance" android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/photo_library_backup_settings" android:singleLine="true" android:layout_weight="1.0" />
+            <ImageButton android:id="@id/backup_settings_close" android:background="@drawable/button_bg" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/ic_close" android:layout_weight="0.0" android:contentDescription="@string/shortcut_close" app:tint="@color/menu_icon_color" />
+        </LinearLayout>
+    </androidx.appcompat.widget.Toolbar>
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/backup_contents_table" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textAppearance="@style/ListItemText" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/trans_from" />
+                    <TextView android:textAppearance="@style/ListItemText" android:textColor="@color/secondary_text_color" android:gravity="end" android:id="@id/backup_settings_from_location" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/not_available" android:layout_weight="1.0" android:layout_marginStart="10.0dp" />
+                </LinearLayout>
+                <LinearLayout android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textAppearance="@style/ListItemText" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/trans_to" />
+                    <TextView android:textAppearance="@style/ListItemText" android:textColor="@color/secondary_text_color" android:gravity="end" android:id="@id/backup_settings_to_location" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/not_available" android:layout_weight="1.0" android:layout_marginStart="10.0dp" />
+                </LinearLayout>
+                <LinearLayout android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textAppearance="@style/ListItemText" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settings_header_section_title_connection" />
+                    <LinearLayout android:gravity="end" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="10.0dp">
+                        <ImageView android:id="@id/backup_settings_connection_imageview" android:layout_width="24.0dp" android:layout_height="24.0dp" />
+                        <TextView android:textAppearance="@style/ListItemText" android:textColor="@color/secondary_text_color" android:id="@id/backup_settings_connection" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/not_available" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textAppearance="@style/ListItemText" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/photo_library_last_backup_time" />
+                    <TextView android:textAppearance="@style/ListItemText" android:textColor="@color/secondary_text_color" android:gravity="end" android:id="@id/backup_settings_last_bacup_time" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/not_available" android:layout_weight="1.0" android:layout_marginStart="10.0dp" />
+                </LinearLayout>
+                <LinearLayout android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textAppearance="@style/ListItemText" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/photo_library_backup_status" />
+                    <TextView android:textAppearance="@style/ListItemText" android:textColor="@color/secondary_text_color" android:gravity="end" android:id="@id/backup_settings_backup_status" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/not_available" android:layout_weight="1.0" android:layout_marginStart="10.0dp" />
+                </LinearLayout>
+                <LinearLayout android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+                    <TextView android:textAppearance="@style/ListItemText" android:textColor="@color/primary_text_color" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/photo_library_backup_auto" android:layout_weight="1.0" />
+                    <androidx.appcompat.widget.SwitchCompat android:id="@id/backup_settings_backup_auto" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <LinearLayout android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textAppearance="@style/ListItemTextSecondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/photo_library_backup_auto_desc" android:maxLines="2" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/no_category_row" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+                    <TextView android:textAppearance="@style/ListItemText" android:textColor="@color/primary_text_color" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/keep_original_struct" android:layout_weight="1.0" />
+                    <ImageView android:id="@id/no_category_row_imageview" android:visibility="invisible" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_checkmark" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/month_category_row" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textAppearance="@style/ListItemText" android:textColor="@color/primary_text_color" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/categorized_by_month" android:layout_weight="1.0" />
+                    <ImageView android:id="@id/month_category_row_imageview" android:visibility="invisible" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_checkmark" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/year_category_row" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textAppearance="@style/ListItemText" android:textColor="@color/primary_text_color" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/categorized_by_year" android:layout_weight="1.0" />
+                    <ImageView android:id="@id/year_category_row_imageview" android:visibility="invisible" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_checkmark" />
+                </LinearLayout>
+                <LinearLayout android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textAppearance="@style/ListItemTextSecondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/photo_backup_categorize_description" android:maxLines="2" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dp">
+                <Button android:textColor="@android:color/white" android:layout_gravity="center_horizontal" android:id="@id/backup_settings_set_backup_location" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="250.0dp" android:text="@string/select_backup_location" android:textAllCaps="false" />
+                <Button android:textColor="@android:color/white" android:layout_gravity="center_horizontal" android:id="@id/backup_settings_start_backup" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:minWidth="250.0dp" android:text="@string/menu_start_backup" android:textAllCaps="false" />
+                <Button android:textColor="@android:color/white" android:layout_gravity="center_horizontal" android:id="@id/backup_settings_delete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:minWidth="250.0dp" android:text="@string/detail_delete" android:textAllCaps="false" android:backgroundTint="@android:color/holo_red_light" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

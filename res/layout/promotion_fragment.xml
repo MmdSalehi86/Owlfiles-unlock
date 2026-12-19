@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/promotion_imageview" android:layout_width="320.0dp" android:layout_height="110.0dp" android:src="@drawable/promo_xmas_sale" android:scaleType="centerCrop" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp">
+        <TextView android:textAppearance="@style/TextAppearance.AppCompat.Title" android:id="@id/promotion_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/promo_coupon" />
+        <TextView android:textAppearance="@style/TextAppearance.AppCompat.Body1" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/promo_coupon_description" android:singleLine="false" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:id="@id/promotion_close_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/shortcut_close" android:textAllCaps="false" style="?android:buttonBarButtonStyle" />
+        <View android:layout_width="50.0dp" android:layout_height="match_parent" />
+        <Button android:id="@id/promotion_discount_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/promo_get_discount" android:textAllCaps="false" style="?android:buttonBarButtonStyle" />
+    </LinearLayout>
+</LinearLayout>

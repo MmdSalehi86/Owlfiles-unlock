@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_context_rename" android:id="@id/folderlist_context_menu_rename" android:title="@string/localfolder_rename" />
+    <item android:icon="@drawable/ic_star_skeleton" android:id="@id/folderlist_context_menu_favorites" android:title="@string/add_to_favorites" />
+    <item android:icon="@drawable/ic_context_duplicate" android:id="@id/folderlist_context_menu_duplicate" android:title="@string/menu_duplicate" />
+    <item android:icon="@drawable/ic_context_download" android:id="@id/folderlist_context_menu_download" android:title="@string/serverfolder_download_title" />
+    <item android:icon="@drawable/ic_context_copy_to" android:id="@id/folderlist_context_menu_copy_to" android:title="@string/copy_to" />
+    <item android:icon="@drawable/ic_context_move_to" android:id="@id/folderlist_context_menu_move_to" android:title="@string/localfolder_move" />
+    <item android:icon="@drawable/ic_context_archive" android:id="@id/folderlist_context_menu_archive" android:title="@string/localfolder_archive" />
+    <item android:icon="@drawable/ic_context_nearby_send" android:id="@id/folderlist_context_menu_nearby_send" android:title="@string/nearby_nearby_send" />
+    <item android:icon="@drawable/ic_context_open_with" android:id="@id/folderlist_context_menu_open_with" android:title="@string/menu_open_with" />
+    <item android:icon="@drawable/ic_context_edit" android:id="@id/folderlist_context_menu_edit_with" android:title="@string/folder_edit_in_place" />
+    <item android:icon="@drawable/ic_context_stream_to" android:id="@id/folderlist_context_menu_stream_to" android:title="@string/detail_stream_to" />
+    <item android:icon="@drawable/ic_shortcut" android:id="@id/folderlist_context_menu_add_to_home" android:visible="false" android:title="@string/menu_add_to_home" />
+    <item android:icon="@drawable/ic_add_to_playlist" android:id="@id/folderlist_context_menu_add_to_playlist" android:visible="false" android:title="@string/add_to_playlist" />
+    <item android:icon="@drawable/ic_context_copy_to" android:id="@id/folderlist_context_menu_copy_path" android:title="@string/serverfolder_copy_path" />
+    <item android:icon="@drawable/ic_context_share" android:id="@id/folderlist_context_menu_share" android:title="@string/menu_share" />
+    <item android:icon="@drawable/ic_context_info" android:id="@id/folderlist_context_menu_info" android:title="@string/info" />
+    <item android:icon="@drawable/ic_context_delete" android:id="@id/folderlist_context_menu_delete" android:title="@string/detail_delete" />
+</menu>

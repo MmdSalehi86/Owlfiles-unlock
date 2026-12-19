@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/netdiag_parent" android:visibility="visible" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:orientation="vertical" android:id="@id/netdiag_loading_container" android:background="#00ffffff" android:focusable="false" android:focusableInTouchMode="false" android:visibility="gone" android:descendantFocusability="blocksDescendants" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <ImageButton android:id="@id/cancel_loading_button" android:background="@drawable/button_bg" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_close" android:layout_centerInParent="true" />
+        <ProgressBar android:id="@id/netdiag_loading_indicator" android:layout_width="80.0dp" android:layout_height="80.0dp" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <ScrollView android:id="@id/scrollView1" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="true" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/resolve_issue_linearLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="30.0dp" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+                <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/netdiag_title" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                <ImageButton android:id="@id/resolve_issue_back" android:background="@drawable/button_bg" android:layout_width="40.0dp" android:layout_height="wrap_content" android:src="@drawable/ic_close" android:contentDescription="@string/shortcut_close" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:tint="@color/menu_icon_color" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <TableLayout android:id="@id/resolve_issue_info_table" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+                <TableRow android:orientation="horizontal">
+                    <ImageView android:layout_width="40.0dp" android:layout_height="40.0dp" app:srcCompat="@android:drawable/ic_menu_mylocation" />
+                    <TextView android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/netdiag_target_host" android:layout_marginStart="10.0dp" />
+                    <TextView android:textSize="11.0sp" android:gravity="end|center" android:id="@id/resolve_issue_target_host_value" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="" android:layout_weight="1.0" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+                </TableRow>
+                <TableRow android:orientation="horizontal">
+                    <ImageView android:layout_width="40.0dp" android:layout_height="40.0dp" app:srcCompat="@android:drawable/ic_menu_sort_by_size" />
+                    <TextView android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/settings_cell_title_port" android:layout_marginStart="10.0dp" />
+                    <TextView android:gravity="end|center" android:id="@id/resolve_issue_port_value" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="" android:layout_weight="1.0" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+                </TableRow>
+                <TableRow android:orientation="horizontal">
+                    <ImageView android:layout_width="40.0dp" android:layout_height="40.0dp" app:srcCompat="@android:drawable/ic_menu_always_landscape_portrait" />
+                    <TextView android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/netdiag_device_ip" android:layout_marginStart="10.0dp" />
+                    <TextView android:textSize="11.0sp" android:gravity="end|center" android:id="@id/resolve_issue_device_ip_value" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="" android:layout_weight="1.0" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+                </TableRow>
+                <TableRow android:orientation="horizontal">
+                    <ImageView android:layout_width="40.0dp" android:layout_height="40.0dp" android:rotation="180.0" app:srcCompat="@android:drawable/ic_menu_info_details" />
+                    <TextView android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/netdiag_app_information" android:layout_marginStart="10.0dp" />
+                    <TextView android:textSize="10.0sp" android:gravity="end|center" android:id="@id/resolve_app_info_value" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="" android:layout_weight="1.0" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+                </TableRow>
+                <TableRow android:orientation="horizontal" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="40.0dp" android:layout_height="40.0dp" app:srcCompat="@android:drawable/ic_menu_preferences" />
+                    <TextView android:gravity="start|center" android:layout_width="151.0dp" android:layout_height="40.0dp" android:text="@string/netdiag_system_information" android:layout_marginStart="10.0dp" />
+                    <TextView android:textSize="10.0sp" android:gravity="end|center" android:id="@id/resolve_sys_info_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:layout_weight="1.0" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+                </TableRow>
+                <TableRow android:orientation="horizontal">
+                    <ImageView android:layout_width="40.0dp" android:layout_height="40.0dp" app:srcCompat="@android:drawable/ic_menu_search" />
+                    <TextView android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/serverfolder_diagnose_resolvehost" android:layout_marginStart="10.0dp" />
+                    <TextView android:textSize="11.0sp" android:gravity="end|center" android:id="@id/resolve_issue_resolve_host_value" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="" android:layout_weight="1.0" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+                </TableRow>
+                <TableRow android:orientation="horizontal">
+                    <ImageView android:layout_width="40.0dp" android:layout_height="40.0dp" app:srcCompat="@android:drawable/ic_menu_send" />
+                    <TextView android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/netdiag_ping" android:layout_marginStart="10.0dp" />
+                    <TextView android:gravity="end|center" android:id="@id/resolve_issue_ping_value" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="" android:layout_weight="1.0" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+                </TableRow>
+                <TableRow android:orientation="horizontal">
+                    <ImageView android:layout_width="40.0dp" android:layout_height="40.0dp" app:srcCompat="@android:drawable/ic_menu_compass" />
+                    <TextView android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/serverfolder_diagnose_connectport" android:layout_marginStart="10.0dp" />
+                    <TextView android:gravity="end|center" android:id="@id/resolve_issue_conn_port_value" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="" android:layout_weight="1.0" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+                </TableRow>
+            </TableLayout>
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

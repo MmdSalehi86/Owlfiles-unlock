@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_comment" android:id="@id/favorites_item_menu_description" android:title="@string/favorites_add_description" />
+    <item android:icon="@drawable/ic_context_open_enclosing_folder" android:id="@id/favorites_item_menu_enclosing_folder" android:title="@string/shortcut_enclosing_folder" />
+    <item android:icon="@drawable/ic_context_download" android:id="@id/favorites_item_menu_download" android:visible="false" android:title="@string/serverfolder_download_title" />
+    <item android:icon="@drawable/ic_context_copy_to" android:id="@id/favorites_item_menu_copy" android:title="@string/copy_to" />
+    <item android:icon="@drawable/ic_context_info" android:id="@id/favorites_item_menu_info" android:title="@string/info" />
+    <item android:icon="@drawable/ic_star_skeleton" android:id="@id/favorites_item_menu_remove_item" android:title="@string/remove_from_favorites" />
+    <item android:icon="@drawable/ic_context_delete" android:id="@id/favorites_item_menu_delete" android:title="@string/folder_delete" />
+</menu>

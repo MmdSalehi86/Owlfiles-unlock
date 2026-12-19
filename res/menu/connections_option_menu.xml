@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_scanner" android:id="@id/serverlist_scan_qrcode" android:background="@drawable/button_bg" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_scanner" android:title="" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_context_connection" android:id="@id/serverlist_menu_connections" android:title="@string/new_connection" app:showAsAction="always">
+        <menu>
+            <item android:icon="@drawable/ic_context_connection" android:id="@id/serverlist_menu_new_connection" android:title="@string/new_connection" />
+            <item android:icon="@drawable/ic_context_sync" android:id="@id/serverlist_menu_sync_connection" android:title="@string/sync_connections" />
+            <item android:icon="@drawable/ic_network_drive" android:id="@id/serverlist_menu_connect_to_server" android:title="@string/connect_to_server" />
+        </menu>
+    </item>
+</menu>

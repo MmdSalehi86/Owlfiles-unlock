@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/permission_description_view" android:background="@color/background" android:paddingTop="50.0dp" android:paddingBottom="50.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textAppearance="@android:style/TextAppearance.Medium" android:id="@id/permission_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="aaaa" />
+    <TextView android:textAppearance="@android:style/TextAppearance.Medium" android:id="@id/permission_message" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="bbbbbbbb" />
+</LinearLayout>

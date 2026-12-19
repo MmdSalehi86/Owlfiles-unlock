@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_context_backup" android:id="@id/app_manager_backup" android:title="@string/backup" />
+    <item android:icon="@drawable/ic_context_share" android:id="@id/app_manager_share" android:title="@string/share" />
+    <item android:icon="@drawable/ic_context_delete" android:id="@id/app_manager_uninstall" android:title="@string/uninstall" />
+</menu>

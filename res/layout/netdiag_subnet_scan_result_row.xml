@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_network_devices" android:layout_marginStart="20.0dp" />
+    <TextView android:layout_gravity="center_vertical" android:id="@id/netdiag_row_ip" android:layout_width="110.0dp" android:layout_height="wrap_content" android:text="255.255.255.255" android:layout_marginStart="10.0dp" />
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="20.0dp">
+        <TextView android:id="@id/netdiag_row_host" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Host Name" />
+        <TextView android:id="@id/netdiag_row_mac" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="96:df:33:b5:25:a1" />
+    </LinearLayout>
+</LinearLayout>

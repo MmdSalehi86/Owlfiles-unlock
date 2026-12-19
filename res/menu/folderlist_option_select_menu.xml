@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_context_select_all" android:id="@id/folderlist_menu_batch_selection" android:title="@string/batch_selection" app:showAsAction="always">
+        <menu>
+            <item android:icon="@drawable/ic_select_range" android:id="@id/folderlist_menu_select_range" android:title="@string/select_range" />
+            <item android:icon="@drawable/ic_context_select_all" android:id="@id/folderlist_menu_select_all" android:title="@string/select_all" />
+        </menu>
+    </item>
+    <item android:icon="@drawable/ic_context_put_back" android:id="@id/folderlist_menu_put_back" android:visible="false" android:title="@string/trash_put_back" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_context_copy_to" android:id="@id/folderlist_menu_copy_to" android:title="@string/copy_to" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_context_move_to" android:id="@id/folderlist_menu_move_to" android:title="@string/localfolder_move" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_context_delete" android:id="@id/folderlist_menu_delete" android:title="@string/detail_delete" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_more_actions" android:id="@id/folderlist_menu_more" android:title="@string/localfolder_more" app:showAsAction="always">
+        <menu>
+            <item android:icon="@drawable/ic_context_rename" android:id="@id/folderlist_menu_rename" android:title="@string/localfolder_rename" />
+            <item android:icon="@drawable/ic_star_skeleton" android:id="@id/folderlist_menu_add_to_favorites" android:title="@string/add_to_favorites" />
+            <item android:icon="@drawable/ic_add_to_playlist" android:id="@id/folderlist_menu_add_to_playlist" android:title="@string/add_to_playlist" />
+            <item android:icon="@drawable/ic_context_archive" android:id="@id/folderlist_archive_menu" android:title="@string/localfolder_archive" />
+            <item android:icon="@drawable/ic_context_nearby_send" android:id="@id/folderlist_nearby_send_menu" android:title="@string/nearby_nearby_send" />
+            <item android:icon="@drawable/ic_context_share" android:id="@id/folderlist_share_menu" android:title="@string/menu_share" />
+        </menu>
+    </item>
+</menu>

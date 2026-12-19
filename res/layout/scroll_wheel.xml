@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@android:color/darker_gray" android:id="@id/wheel_textview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" />
+    <com.yalantis.ucrop.view.widget.HorizontalProgressWheelView android:id="@id/scroll_wheel" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/wheel_textview" />
+</RelativeLayout>

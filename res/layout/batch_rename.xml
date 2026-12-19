@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:layout_gravity="center_horizontal" android:background="@drawable/close_indicator" android:layout_width="50.0dp" android:layout_height="5.0dp" android:layout_marginTop="5.0dp" android:layout_marginBottom="40.0dp" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.google.android.material.button.MaterialButtonToggleGroup android:layout_gravity="center_horizontal" android:id="@id/batch_rename_act_toggle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp">
+            <Button android:id="@id/batch_rename_act_replace" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/batch_rename_replace_text" android:textAllCaps="false" style="?materialButtonOutlinedStyle" />
+            <Button android:id="@id/batch_rename_act_add" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/batch_rename_add_text" android:textAllCaps="false" style="?materialButtonOutlinedStyle" />
+            <Button android:id="@id/batch_rename_act_format" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/batch_rename_format" android:textAllCaps="false" style="?materialButtonOutlinedStyle" />
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+        <LinearLayout android:orientation="vertical" android:id="@id/batch_rename_act_group_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp">
+            <EditText android:id="@id/batch_rename_tf_find" android:layout_width="match_parent" android:layout_height="match_parent" android:hint="@string/batch_rename_find" android:singleLine="true" />
+            <EditText android:id="@id/batch_rename_tf_replace" android:layout_width="match_parent" android:layout_height="match_parent" android:hint="@string/batch_rename_replace_with" android:singleLine="true" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/batch_rename_act_group_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp">
+            <EditText android:id="@id/batch_rename_tf_add" android:layout_width="match_parent" android:layout_height="match_parent" android:hint="@string/batch_rename_add_text" android:singleLine="true" />
+            <com.google.android.material.button.MaterialButtonToggleGroup android:layout_gravity="center_horizontal" android:id="@id/batch_rename_add_toggle" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <Button android:id="@id/batch_rename_add_after_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/batch_rename_after_name" android:textAllCaps="false" style="?materialButtonOutlinedStyle" />
+                <Button android:id="@id/batch_rename_add_before_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/batch_rename_before_name" android:textAllCaps="false" style="?materialButtonOutlinedStyle" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/batch_rename_act_group_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp">
+            <com.google.android.material.button.MaterialButtonToggleGroup android:layout_gravity="center_horizontal" android:id="@id/batch_rename_format_type" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <Button android:id="@id/batch_rename_format_name_index" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/batch_rename_name_and_index" android:textAllCaps="false" style="?materialButtonOutlinedStyle" />
+                <Button android:id="@id/batch_rename_format_name_counter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/batch_rename_name_and_counter" android:textAllCaps="false" style="?materialButtonOutlinedStyle" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+            <EditText android:id="@id/batch_rename_format_tf_custom" android:layout_width="match_parent" android:layout_height="match_parent" android:hint="@string/batch_rename_custom_format" android:singleLine="true" />
+            <EditText android:id="@id/batch_rename_format_tf_start" android:layout_width="match_parent" android:layout_height="match_parent" android:hint="@string/batch_rename_start_numbers_at" android:singleLine="true" android:maxLength="9" android:inputType="number" />
+            <com.google.android.material.button.MaterialButtonToggleGroup android:layout_gravity="center_horizontal" android:id="@id/batch_rename_format_before_after_name" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <Button android:id="@id/batch_rename_format_after_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/batch_rename_after_name" android:textAllCaps="false" style="?materialButtonOutlinedStyle" />
+                <Button android:id="@id/batch_rename_format_before_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/batch_rename_before_name" android:textAllCaps="false" style="?materialButtonOutlinedStyle" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+        </LinearLayout>
+        <Button android:textColor="@android:color/white" android:layout_gravity="center_horizontal" android:id="@id/batch_rename_button" android:layout_width="200.0dp" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/localfolder_rename" android:textAllCaps="false" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" style="@style/Widget.MaterialComponents.Button" />
+        <ListView android:id="@id/batch_rename_preview" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="20.0dp" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" android:nestedScrollingEnabled="true" />
+    </LinearLayout>
+</LinearLayout>

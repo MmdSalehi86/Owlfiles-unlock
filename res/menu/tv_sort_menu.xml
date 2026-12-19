@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/folderlist_view_group">
+        <item android:icon="@drawable/ic_grid" android:id="@id/folderlist_menu_grid_view" android:title="@string/menu_grid_view" />
+        <item android:icon="@drawable/ic_list" android:id="@id/folderlist_menu_list_view" android:title="@string/menu_list_view" />
+    </group>
+    <group android:id="@id/folderlist_sort_group">
+        <item android:icon="@drawable/ic_blank" android:id="@id/folderlist_menu_sort_name" android:title="@string/sort_name" />
+        <item android:icon="@drawable/ic_blank" android:id="@id/folderlist_menu_sort_date" android:title="@string/sort_date" />
+        <item android:icon="@drawable/ic_blank" android:id="@id/folderlist_menu_sort_size" android:title="@string/sort_size" />
+        <item android:icon="@drawable/ic_blank" android:id="@id/folderlist_menu_sort_type" android:title="@string/sort_type" />
+    </group>
+    <item android:icon="@drawable/ic_blank" android:id="@id/folderlist_menu_folder_first" android:title="@string/sort_folder_first" />
+</menu>

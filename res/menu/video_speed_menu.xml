@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_blank" android:id="@id/speed_menu_050" android:title="0.5x" />
+    <item android:icon="@drawable/ic_blank" android:id="@id/speed_menu_075" android:title="0.75x" />
+    <item android:icon="@drawable/ic_blank" android:id="@id/speed_menu_100" android:title="1x" />
+    <item android:icon="@drawable/ic_blank" android:id="@id/speed_menu_125" android:title="1.25x" />
+    <item android:icon="@drawable/ic_blank" android:id="@id/speed_menu_150" android:title="1.5x" />
+    <item android:icon="@drawable/ic_blank" android:id="@id/speed_menu_200" android:title="2x" />
+    <item android:icon="@drawable/ic_blank" android:id="@id/speed_menu_250" android:title="2.5x" />
+    <item android:icon="@drawable/ic_blank" android:id="@id/speed_menu_300" android:title="3x" />
+</menu>

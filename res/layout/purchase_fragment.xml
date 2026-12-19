@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/background" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/purchase_navbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+        <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/title_color" android:gravity="center" android:layout_gravity="center" android:id="@id/purchase_title_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/pro_name" android:singleLine="true" />
+        <ImageButton android:layout_gravity="end" android:id="@id/purchase_close_button" android:background="@drawable/button_bg" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_close" android:contentDescription="@string/shortcut_close" app:tint="@color/menu_icon_color" />
+    </FrameLayout>
+    <View android:id="@id/purchase_navbar_separator" android:layout_below="@id/purchase_navbar" style="@style/HorizontalDivider" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/purchase_navbar_separator">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_purchase_header" />
+            <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/primary_text_color" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/subscription_title" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="5.0pt" android:textColor="@android:color/holo_green_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/circle_symbol" android:layout_marginStart="20.0dp" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subscription_feature1" android:layout_marginStart="5.0dp" android:layout_marginEnd="20.0dp" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="5.0pt" android:textColor="@android:color/holo_green_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/circle_symbol" android:layout_marginStart="20.0dp" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subscription_feature2" android:layout_marginStart="5.0dp" android:layout_marginEnd="20.0dp" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="5.0pt" android:textColor="@android:color/holo_green_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/circle_symbol" android:layout_marginStart="20.0dp" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subscription_feature3" android:layout_marginStart="5.0dp" android:layout_marginEnd="20.0dp" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="5.0pt" android:textColor="@android:color/holo_green_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/circle_symbol" android:layout_marginStart="20.0dp" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subscription_feature4" android:layout_marginStart="5.0dp" android:layout_marginEnd="20.0dp" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="5.0pt" android:textColor="@android:color/holo_green_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/circle_symbol" android:layout_marginStart="20.0dp" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subscription_feature5" android:layout_marginStart="5.0dp" android:layout_marginEnd="20.0dp" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="5.0pt" android:textColor="@android:color/holo_green_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/circle_symbol" android:layout_marginStart="20.0dp" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subscription_feature6" android:layout_marginStart="5.0dp" android:layout_marginEnd="20.0dp" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="40.0dp">
+                <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subscription_monthly" />
+                <Button android:textAppearance="?android:textAppearanceMedium" android:textColor="@android:color/white" android:id="@id/purchase_monthly_button" android:layout_width="300.0dp" android:layout_height="50.0dp" android:layout_marginTop="5.0dp" android:backgroundTint="@android:color/holo_red_light" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/secondary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="@string/subscription_monthly_trial" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/secondary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="@string/subscription_monthly_description" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="40.0dp">
+                <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subscription_yearly" />
+                <Button android:textAppearance="?android:textAppearanceMedium" android:textColor="@android:color/white" android:id="@id/purchase_yearly_button" android:layout_width="300.0dp" android:layout_height="50.0dp" android:layout_marginTop="5.0dp" android:backgroundTint="@android:color/holo_red_light" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/secondary_text_color" android:id="@id/purchase_yearly_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="@string/subscription_yearly_trial" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/secondary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="@string/subscription_monthly_description" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="40.0dp">
+                <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subscription_lifetime" />
+                <Button android:textAppearance="?android:textAppearanceMedium" android:textColor="@android:color/white" android:id="@id/purchase_lifetime_button" android:layout_width="300.0dp" android:layout_height="50.0dp" android:layout_marginTop="5.0dp" android:backgroundTint="@android:color/holo_red_light" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/secondary_text_color" android:id="@id/purchase_lifetime_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="@string/subscription_lifetime_subtitle" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/secondary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="@string/subscription_monthly_description" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/color_accent" android:id="@id/purchase_coupon_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/promo_coupon" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/color_accent" android:id="@id/purchase_restore_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/purchase_restore" android:layout_marginStart="30.0dp" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/color_accent" android:id="@id/purchase_privacy_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/privacy_policy" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/color_accent" android:id="@id/purchase_terms_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/terms_of_use" android:layout_marginStart="30.0dp" />
+            </LinearLayout>
+            <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/color_accent" android:layout_gravity="center_horizontal" android:id="@id/purchase_contact_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/about_feedback" />
+            <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="@color/secondary_text_color" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:text="@string/subscription_notice" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="5.0pt" android:textColor="@android:color/holo_green_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/circle_symbol" android:layout_marginStart="20.0dp" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/secondary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subscription_notice1" android:layout_marginStart="5.0dp" android:layout_marginEnd="20.0dp" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="5.0pt" android:textColor="@android:color/holo_green_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/circle_symbol" android:layout_marginStart="20.0dp" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/secondary_text_color" android:id="@id/purchase_subscription_notice2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subscription_notice2" android:layout_marginStart="5.0dp" android:layout_marginEnd="20.0dp" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="5.0pt" android:textColor="@android:color/holo_green_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/circle_symbol" android:layout_marginStart="20.0dp" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/secondary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subscription_notice3" android:layout_marginStart="5.0dp" android:layout_marginEnd="20.0dp" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="5.0pt" android:textColor="@android:color/holo_green_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/circle_symbol" android:layout_marginStart="20.0dp" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/secondary_text_color" android:id="@id/purchase_subscription_notice4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subscription_notice4" android:layout_marginStart="5.0dp" android:layout_marginEnd="20.0dp" />
+            </LinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="50.0dp" />
+        </LinearLayout>
+    </ScrollView>
+    <ProgressBar android:id="@id/purchase_loading_indicator" android:visibility="gone" android:layout_width="80.0dp" android:layout_height="80.0dp" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+</RelativeLayout>

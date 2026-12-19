@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen app:iconSpaceReserved="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceScreen android:title="@string/setting_cell_title_textencoding" android:key="text_encoding" app:iconSpaceReserved="false" />
+    <PreferenceScreen android:title="@string/menu_font_size" android:key="font_size" app:iconSpaceReserved="false" />
+</PreferenceScreen>

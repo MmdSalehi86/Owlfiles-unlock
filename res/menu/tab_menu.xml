@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_myfiles_tab" android:enabled="true" android:id="@id/menu_nav_myfiles" android:title="@string/local_title" />
+    <item android:icon="@drawable/ic_connections_tab_skeleton" android:enabled="true" android:id="@id/menu_nav_connections" android:title="@string/serverlist_connections" />
+    <item android:icon="@drawable/ic_favorites_skeleton" android:enabled="true" android:id="@id/menu_nav_favorites" android:title="@string/favorites" />
+    <item android:icon="@drawable/ic_more_tab_skeleton" android:enabled="true" android:id="@id/menu_nav_more" android:title="@string/localfolder_more" />
+</menu>

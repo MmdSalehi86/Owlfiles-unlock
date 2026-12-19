@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_context_open_enclosing_folder" android:id="@id/search_context_menu_open_enclosing_folder" android:title="@string/shortcut_enclosing_folder" />
+    <item android:icon="@drawable/ic_star_skeleton" android:id="@id/search_context_menu_favorites" android:title="@string/add_to_favorites" />
+    <item android:icon="@drawable/ic_context_download" android:id="@id/search_context_menu_download" android:title="@string/serverfolder_download_title" />
+    <item android:icon="@drawable/ic_context_rename" android:id="@id/search_context_menu_rename" android:title="@string/serverfolder_rename_title" />
+    <item android:icon="@drawable/ic_context_copy_to" android:id="@id/search_context_menu_copy_to" android:title="@string/copy_to" />
+    <item android:icon="@drawable/ic_context_open_with" android:id="@id/search_context_menu_open_with" android:title="@string/menu_open_with" />
+    <item android:icon="@drawable/ic_context_share" android:id="@id/search_context_menu_share" android:title="@string/menu_share" />
+    <item android:icon="@drawable/ic_context_info" android:id="@id/search_context_menu_info" android:title="@string/info" />
+    <item android:icon="@drawable/ic_context_delete" android:id="@id/search_context_menu_delete" android:title="@string/detail_delete" />
+</menu>

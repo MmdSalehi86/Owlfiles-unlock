@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/background" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textAppearance="@style/TextAppearance.MaterialComponents.Headline5" android:gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/privacy_policy" />
+    <TextView android:id="@id/privacy_summary_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:id="@id/privacy_disagree_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/privacy_disagree" android:layout_marginStart="10.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextButtonStyle" />
+        <Button android:id="@id/privacy_agree_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/privacy_agree" android:layout_marginEnd="10.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextButtonStyle" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

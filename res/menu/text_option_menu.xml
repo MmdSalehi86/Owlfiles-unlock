@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/text_setting" android:title="@string/settings_title_settings" />
+    <item android:id="@id/text_menu_share" android:title="@string/menu_share" />
+    <item android:id="@id/text_menu_open_in" android:title="@string/menu_open_with" />
+</menu>

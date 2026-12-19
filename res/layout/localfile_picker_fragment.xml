@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/localfile_picker" android:background="@color/background" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/localfile_picker_navbar" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" android:layout_alignParentStart="true">
+        <ImageButton android:id="@id/localfile_picker_back_button" android:background="@drawable/button_bg" android:layout_width="50.0dp" android:layout_height="50.0dp" android:src="@drawable/ic_back" android:layout_weight="0.0" android:contentDescription="@string/back" app:tint="@color/menu_icon_color" />
+        <TextView android:textAppearance="@style/TitleAppearance" android:gravity="center" android:layout_gravity="center" android:id="@id/localfile_picker_title_textview" android:layout_width="match_parent" android:layout_height="wrap_content" android:lines="1" android:layout_weight="1.0" />
+    </LinearLayout>
+    <ListView android:id="@id/localfile_picker_listview" android:nextFocusDown="@id/localfile_picker_select_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@id/localfile_picker_divider_bottom" android:layout_below="@id/localfile_picker_navbar" android:layout_alignParentStart="true" />
+    <View android:id="@id/localfile_picker_divider_bottom" android:layout_above="@id/localfile_picker_toolbar" android:layout_alignParentStart="true" style="@style/HorizontalDivider" />
+    <LinearLayout android:id="@id/localfile_picker_toolbar" android:background="@color/toolbar_color" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_alignParentStart="true">
+        <Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <Button android:id="@id/localfile_picker_cancel_button" android:nextFocusUp="@id/localfile_picker_listview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" android:layout_weight="0.0" style="@style/TextButtonStyle" />
+        <Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <View style="@style/VerticalDivider" />
+        <Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <Button android:id="@id/localfile_picker_select_button" android:nextFocusUp="@id/localfile_picker_listview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/select" android:layout_weight="0.0" style="@style/TextButtonStyle" />
+        <Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    </LinearLayout>
+</RelativeLayout>

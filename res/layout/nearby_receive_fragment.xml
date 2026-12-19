@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/nearby_bg_color" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/nearby_receive_navbar" android:paddingTop="30.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" android:layout_alignParentStart="true">
+        <ImageButton android:id="@id/nearby_receive_back_button" android:background="@drawable/button_bg" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_back" android:tint="@android:color/white" android:contentDescription="@string/back" />
+        <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:gravity="start" android:layout_gravity="center" android:id="@id/nearby_receive_title" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <TextView android:textSize="18.0sp" android:textColor="@android:color/white" android:gravity="center_horizontal" android:id="@id/nearby_receive_status" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:text="@string/nearby_discovering" android:layout_below="@id/nearby_receive_navbar" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/nearby_receive_status" android:layout_alignParentBottom="true">
+        <com.skyjos.fileexplorer.ui.widget.WaveView android:id="@id/nearby_receive_waveview" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/nearby_receive_device_view" android:layout_width="200.0dp" android:layout_height="75.0dp" android:layout_centerInParent="true">
+            <ImageView android:layout_width="60.0dp" android:layout_height="60.0dp" android:src="@drawable/nearby_device" />
+            <TextView android:textSize="12.0sp" android:textColor="@android:color/white" android:id="@id/nearby_receive_device_name" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </RelativeLayout>
+    <ListView android:id="@id/nearby_progress_listview" android:background="@color/background" android:paddingBottom="80.0dp" android:visibility="gone" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@color/separator" android:dividerHeight="0.8000001dp" android:layout_below="@id/nearby_receive_navbar" android:layout_alignParentBottom="true" />
+</RelativeLayout>

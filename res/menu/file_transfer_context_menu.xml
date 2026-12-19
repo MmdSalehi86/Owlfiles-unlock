@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/transfer_context_menu_cancel" android:title="@string/cancel" />
+    <item android:id="@id/transfer_context_menu_remove" android:title="@string/settings_remove_permission" />
+</menu>

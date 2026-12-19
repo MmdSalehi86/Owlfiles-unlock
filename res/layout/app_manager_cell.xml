@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/app_manager_cell_imageview" android:layout_width="50.0dp" android:layout_height="50.0dp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textAppearance="@style/ListItemText" android:gravity="center" android:layout_gravity="center" android:id="@id/app_manager_cell_textview" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="2" android:layout_weight="1.0" />
+        <ImageButton android:id="@id/app_manager_cell_context_button" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_cell_option" android:contentDescription="@string/localfolder_more" style="?android:actionButtonStyle" />
+    </LinearLayout>
+</LinearLayout>

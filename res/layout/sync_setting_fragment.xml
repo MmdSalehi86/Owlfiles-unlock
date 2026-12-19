@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:background="@color/background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar android:id="@id/settings_topbar" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textAppearance="@style/TitleAppearance" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sync_sync_settings" android:layout_weight="1.0" />
+            <ImageButton android:id="@id/sync_setting_close_button" android:background="@drawable/button_bg" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_close" android:layout_weight="0.0" android:contentDescription="@string/shortcut_close" android:layout_marginEnd="10.0dp" />
+        </LinearLayout>
+    </androidx.appcompat.widget.Toolbar>
+    <ScrollView android:id="@id/sync_setting_scrollview" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/settings_topbar">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="40.0dp" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp">
+            <LinearLayout android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textAppearance="@style/ListItemText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sync_sync_name" />
+                <EditText android:gravity="end" android:id="@id/sync_setting_name" android:layout_width="0.0dp" android:layout_height="wrap_content" android:lines="1" android:layout_weight="1.0" android:inputType="textAutoComplete" android:layout_marginStart="10.0dp" android:autofillHints="name" />
+            </LinearLayout>
+            <LinearLayout android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textAppearance="@style/ListItemText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sync_status" />
+                <LinearLayout android:gravity="end" android:orientation="horizontal" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="5.0pt" android:id="@id/sync_setting_status_symbol" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/circle_symbol" />
+                    <TextView android:textAppearance="@style/ListItemText" android:textColor="@color/secondary_text_color" android:id="@id/sync_setting_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="2.0dp" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textAppearance="@style/ListItemText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sync_last_sync_time" />
+                <TextView android:textAppearance="@style/ListItemText" android:textColor="@color/secondary_text_color" android:gravity="end" android:id="@id/sync_setting_last_sync_time" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="10.0dp" />
+            </LinearLayout>
+            <LinearLayout android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textAppearance="@style/ListItemText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sync_local_location" />
+                <TextView android:textAppearance="@style/ListItemText" android:textColor="@color/secondary_text_color" android:gravity="end" android:id="@id/sync_setting_local_location" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="10.0dp" />
+            </LinearLayout>
+            <LinearLayout android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textAppearance="@style/ListItemText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sync_remote_location" />
+                <TextView android:textAppearance="@style/ListItemText" android:textColor="@color/secondary_text_color" android:gravity="end" android:id="@id/sync_setting_remote_location" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="10.0dp" />
+            </LinearLayout>
+            <LinearLayout android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textAppearance="@style/ListItemText" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/settings_header_section_title_connection" android:layout_weight="1.0" />
+                <LinearLayout android:gravity="end" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:id="@id/sync_setting_connection_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" />
+                    <TextView android:textAppearance="@style/ListItemText" android:textColor="@color/secondary_text_color" android:id="@id/sync_setting_connection_name" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <ImageButton android:id="@id/sync_setting_link_connection" android:background="@android:color/transparent" android:layout_width="50.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_context_edit" android:layout_marginStart="10.0dp" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dp">
+                <TextView android:textAppearance="@style/ListItemText" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/sync_direction" android:layout_weight="1.0" />
+                <TextView android:textAppearance="@style/ListItemText" android:textColor="@color/color_accent" android:gravity="end" android:id="@id/sync_setting_sync_direction" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sync_direction_two_ways" />
+            </LinearLayout>
+            <TextView android:textAppearance="@style/ListItemTextSecondary" android:id="@id/sync_direction_description_textview" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/sync_direction_error_message" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+            <LinearLayout android:id="@id/sync_setting_no_deletion_row" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp">
+                <TextView android:textAppearance="@style/ListItemText" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/never_delete_files" android:layout_weight="1.0" />
+                <androidx.appcompat.widget.SwitchCompat android:id="@id/sync_setting_no_deletion" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp">
+                <TextView android:textAppearance="@style/ListItemText" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/auto_sync" android:layout_weight="1.0" />
+                <androidx.appcompat.widget.SwitchCompat android:id="@id/sync_setting_auto_sync" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <TextView android:textAppearance="@style/ListItemTextSecondary" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/auto_sync_description" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+            <Button android:textColor="@android:color/white" android:layout_gravity="center_horizontal" android:id="@id/sync_setting_sync_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:minWidth="200.0dp" android:text="@string/sync_start_sync" android:textAllCaps="false" />
+        </LinearLayout>
+    </ScrollView>
+    <ProgressBar android:id="@id/sync_setting_loading_indicator" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

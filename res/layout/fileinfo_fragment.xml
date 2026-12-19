@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_gravity="center_horizontal" android:background="@drawable/close_indicator" android:layout_width="50.0dp" android:layout_height="5.0dp" android:layout_marginTop="5.0dp" android:layout_marginBottom="40.0dp" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="10.0dp" android:paddingEnd="10.0dp">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp">
+            <TextView android:gravity="end" android:layout_width="80.0dp" android:layout_height="wrap_content" android:text="@string/properties_name" />
+            <TextView android:id="@id/fileinfo_name_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp">
+            <TextView android:gravity="end" android:layout_width="80.0dp" android:layout_height="wrap_content" android:text="@string/properties_type" />
+            <TextView android:id="@id/fileinfo_type_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp">
+            <TextView android:gravity="end" android:layout_width="80.0dp" android:layout_height="wrap_content" android:text="@string/properties_location" />
+            <ImageView android:id="@id/fileinfo_location_icon" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" />
+            <TextView android:id="@id/fileinfo_location_value" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp">
+            <TextView android:gravity="end" android:layout_width="80.0dp" android:layout_height="wrap_content" android:text="@string/properties_path" />
+            <TextView android:id="@id/fileinfo_path_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/fileinfo_size_holder" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp">
+            <TextView android:gravity="end" android:layout_width="80.0dp" android:layout_height="wrap_content" android:text="@string/properties_size" />
+            <TextView android:id="@id/fileinfo_size_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp">
+            <TextView android:gravity="end" android:layout_width="80.0dp" android:layout_height="wrap_content" android:text="@string/properties_modified_date" />
+            <TextView android:id="@id/fileinfo_modified_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/fileinfo_contains_holder" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp">
+            <TextView android:gravity="end" android:layout_width="80.0dp" android:layout_height="wrap_content" android:text="@string/properties_contains" />
+            <TextView android:id="@id/fileinfo_contains_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/fileinfo_sync_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:paddingStart="10.0dp" android:paddingEnd="10.0dp">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp">
+            <TextView android:gravity="end" android:layout_width="80.0dp" android:layout_height="wrap_content" android:text="@string/properties_sync_name" />
+            <TextView android:id="@id/fileinfo_sync_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp">
+            <TextView android:gravity="end" android:layout_width="80.0dp" android:layout_height="wrap_content" android:text="@string/properties_sync_status" />
+            <TextView android:id="@id/fileinfo_sync_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/properties_sync_time" />
+            <TextView android:id="@id/fileinfo_sync_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/properties_sync_with_conn" />
+            <ImageView android:id="@id/fileinfo_sync_conn_icon" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" />
+            <TextView android:id="@id/fileinfo_sync_conn" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp">
+            <TextView android:gravity="end" android:layout_width="80.0dp" android:layout_height="wrap_content" />
+            <TextView android:id="@id/fileinfo_sync_with_location" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="end" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp">
+        <Button android:id="@id/fileinfo_copy_path" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/serverfolder_copy_path" style="@style/TextButtonStyle" />
+    </LinearLayout>
+</LinearLayout>

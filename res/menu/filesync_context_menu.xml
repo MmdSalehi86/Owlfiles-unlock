@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_context_sync" android:id="@id/filesync_context_menu_sync" android:title="@string/sync_start_sync" />
+    <item android:icon="@drawable/ic_context_settings" android:id="@id/filesync_context_menu_sync_settings" android:title="@string/sync_sync_settings" />
+    <item android:icon="@drawable/ic_star_skeleton" android:id="@id/filesync_context_menu_favorite" android:title="@string/add_to_favorites" />
+    <item android:icon="@drawable/ic_context_delete" android:id="@id/filesync_context_menu_delete" android:title="@string/delete_sync_instance" />
+</menu>
