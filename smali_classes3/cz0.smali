@@ -1,0 +1,33 @@
+.class public abstract Lcz0;
+.super Ljava/lang/Object;
+.source "r8-map-id-27266958bb3a0ff8ac6af0c3ea3bc8f6e793c63e560793c90e5081cf836804d2"
+
+
+# static fields
+.field public static final a:Lp50;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    sget-object v0, Lty0;->c:Ljava/util/logging/Logger;
+
+    .line 2
+    .line 3
+    new-instance v0, Lp50;
+
+    .line 4
+    .line 5
+    invoke-direct {v0}, Lp50;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, Lcz0;->a:Lp50;
+
+    .line 9
+    .line 10
+    return-void
+.end method
