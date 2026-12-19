@@ -1,0 +1,23 @@
+# Build tools & outputs
+.build-tools/
+build/
+dist/
+*.apk
+*.idsig
+
+# Local signing keys (keep unknown/.../google.jks)
+*.keystore
+/*.jks
+
+# Optional: unused original manifest/Play stamp
+original/
+
+# OS & IDE
+.vscode/
+.idea/
+*.log
+*.tmp
+*.bak
+Thumbs.db
+desktop.ini
+.DS_Store

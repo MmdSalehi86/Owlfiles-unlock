@@ -1,0 +1,8 @@
+Owlfiles 14.6 (com.skyjos.apps.fileexplorerfree) - rebuildable apktool project
+Rebuild : java -jar apktool.jar b <this-dir> -o out.apk   (apktool 3.0.3, bundled smali + aapt2)
+Sign    : uber-apk-signer 1.3.0 (debug key) -> v3 signature + zipalign verified
+Result  : build OK, 0 errors. Re-disassembled rebuilt APK: 10472 + 7936 + 10974 smali files (same counts as original).
+Diff vs original smali: 30 files / 56 lines, ALL are explicit default static initializers (e.g. '= false', '= null') dropped - semantically identical.
+Resources: identical file set after apktool normalizes -v21..-v32 qualifier dirs (minSdk=32). Only stamp-cert-sha256 (Play stamp) and old META-INF signature are gone.
+Caveats : 98 'Unresolved resource reference' warnings at decode (dangling refs left by resource shrinking) - build still succeeds.
+          DEX bytes differ from original (re-assembled), signature is a debug key (not the original developer key).
