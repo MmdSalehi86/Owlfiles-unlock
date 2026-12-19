@@ -1,0 +1,170 @@
+.class public Lcom/microsoft/graph/models/PermissionGrantParameterSet;
+.super Ljava/lang/Object;
+.source "r8-map-id-27266958bb3a0ff8ac6af0c3ea3bc8f6e793c63e560793c90e5081cf836804d2"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/microsoft/graph/models/PermissionGrantParameterSet$PermissionGrantParameterSetBuilder;
+    }
+.end annotation
+
+
+# instance fields
+.field public recipients:Ljava/util/List;
+    .annotation runtime Ld76;
+        alternate = {
+            "Recipients"
+        }
+        value = "recipients"
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lcom/microsoft/graph/models/DriveRecipient;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation runtime Ln62;
+    .end annotation
+.end field
+
+.field public roles:Ljava/util/List;
+    .annotation runtime Ld76;
+        alternate = {
+            "Roles"
+        }
+        value = "roles"
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation runtime Ln62;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 13
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public constructor <init>(Lcom/microsoft/graph/models/PermissionGrantParameterSet$PermissionGrantParameterSetBuilder;)V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p1, Lcom/microsoft/graph/models/PermissionGrantParameterSet$PermissionGrantParameterSetBuilder;->roles:Ljava/util/List;
+
+    .line 5
+    .line 6
+    iput-object v0, p0, Lcom/microsoft/graph/models/PermissionGrantParameterSet;->roles:Ljava/util/List;
+
+    .line 7
+    .line 8
+    iget-object p1, p1, Lcom/microsoft/graph/models/PermissionGrantParameterSet$PermissionGrantParameterSetBuilder;->recipients:Ljava/util/List;
+
+    .line 9
+    .line 10
+    iput-object p1, p0, Lcom/microsoft/graph/models/PermissionGrantParameterSet;->recipients:Ljava/util/List;
+
+    .line 11
+    .line 12
+    return-void
+.end method
+
+.method public static newBuilder()Lcom/microsoft/graph/models/PermissionGrantParameterSet$PermissionGrantParameterSetBuilder;
+    .locals 1
+
+    .line 1
+    new-instance v0, Lcom/microsoft/graph/models/PermissionGrantParameterSet$PermissionGrantParameterSetBuilder;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lcom/microsoft/graph/models/PermissionGrantParameterSet$PermissionGrantParameterSetBuilder;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public getFunctionOptions()Ljava/util/List;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Lcom/microsoft/graph/options/FunctionOption;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v1, p0, Lcom/microsoft/graph/models/PermissionGrantParameterSet;->roles:Ljava/util/List;
+
+    .line 7
+    .line 8
+    if-eqz v1, :cond_0
+
+    .line 9
+    .line 10
+    const-string v2, "roles"
+
+    .line 11
+    .line 12
+    invoke-static {v2, v1, v0}, Lu60;->a(Ljava/lang/String;Ljava/util/List;Ljava/util/ArrayList;)V
+
+    .line 13
+    .line 14
+    .line 15
+    :cond_0
+    iget-object p0, p0, Lcom/microsoft/graph/models/PermissionGrantParameterSet;->recipients:Ljava/util/List;
+
+    .line 16
+    .line 17
+    if-eqz p0, :cond_1
+
+    .line 18
+    .line 19
+    const-string v1, "recipients"
+
+    .line 20
+    .line 21
+    invoke-static {v1, p0, v0}, Lu60;->a(Ljava/lang/String;Ljava/util/List;Ljava/util/ArrayList;)V
+
+    .line 22
+    .line 23
+    .line 24
+    :cond_1
+    return-object v0
+.end method

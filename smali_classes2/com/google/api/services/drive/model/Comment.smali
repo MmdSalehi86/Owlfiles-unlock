@@ -1,0 +1,476 @@
+.class public final Lcom/google/api/services/drive/model/Comment;
+.super Lcom/google/api/client/json/GenericJson;
+.source "r8-map-id-27266958bb3a0ff8ac6af0c3ea3bc8f6e793c63e560793c90e5081cf836804d2"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/google/api/services/drive/model/Comment$QuotedFileContent;
+    }
+.end annotation
+
+
+# instance fields
+.field private anchor:Ljava/lang/String;
+    .annotation runtime Lcom/google/api/client/util/Key;
+    .end annotation
+.end field
+
+.field private author:Lcom/google/api/services/drive/model/User;
+    .annotation runtime Lcom/google/api/client/util/Key;
+    .end annotation
+.end field
+
+.field private content:Ljava/lang/String;
+    .annotation runtime Lcom/google/api/client/util/Key;
+    .end annotation
+.end field
+
+.field private createdTime:Lcom/google/api/client/util/DateTime;
+    .annotation runtime Lcom/google/api/client/util/Key;
+    .end annotation
+.end field
+
+.field private deleted:Ljava/lang/Boolean;
+    .annotation runtime Lcom/google/api/client/util/Key;
+    .end annotation
+.end field
+
+.field private htmlContent:Ljava/lang/String;
+    .annotation runtime Lcom/google/api/client/util/Key;
+    .end annotation
+.end field
+
+.field private id:Ljava/lang/String;
+    .annotation runtime Lcom/google/api/client/util/Key;
+    .end annotation
+.end field
+
+.field private kind:Ljava/lang/String;
+    .annotation runtime Lcom/google/api/client/util/Key;
+    .end annotation
+.end field
+
+.field private modifiedTime:Lcom/google/api/client/util/DateTime;
+    .annotation runtime Lcom/google/api/client/util/Key;
+    .end annotation
+.end field
+
+.field private quotedFileContent:Lcom/google/api/services/drive/model/Comment$QuotedFileContent;
+    .annotation runtime Lcom/google/api/client/util/Key;
+    .end annotation
+.end field
+
+.field private replies:Ljava/util/List;
+    .annotation runtime Lcom/google/api/client/util/Key;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lcom/google/api/services/drive/model/Reply;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private resolved:Ljava/lang/Boolean;
+    .annotation runtime Lcom/google/api/client/util/Key;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/google/api/client/json/GenericJson;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic clone()Lcom/google/api/client/json/GenericJson;
+    .locals 0
+
+    .line 10
+    invoke-virtual {p0}, Lcom/google/api/services/drive/model/Comment;->clone()Lcom/google/api/services/drive/model/Comment;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic clone()Lcom/google/api/client/util/GenericData;
+    .locals 0
+
+    .line 8
+    invoke-virtual {p0}, Lcom/google/api/services/drive/model/Comment;->clone()Lcom/google/api/services/drive/model/Comment;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public clone()Lcom/google/api/services/drive/model/Comment;
+    .locals 0
+
+    .line 1
+    invoke-super {p0}, Lcom/google/api/client/json/GenericJson;->clone()Lcom/google/api/client/json/GenericJson;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    check-cast p0, Lcom/google/api/services/drive/model/Comment;
+
+    .line 6
+    .line 7
+    return-object p0
+.end method
+
+.method public bridge synthetic clone()Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/CloneNotSupportedException;
+        }
+    .end annotation
+
+    .line 9
+    invoke-virtual {p0}, Lcom/google/api/services/drive/model/Comment;->clone()Lcom/google/api/services/drive/model/Comment;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public getAnchor()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/google/api/services/drive/model/Comment;->anchor:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getAuthor()Lcom/google/api/services/drive/model/User;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/google/api/services/drive/model/Comment;->author:Lcom/google/api/services/drive/model/User;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getContent()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/google/api/services/drive/model/Comment;->content:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getCreatedTime()Lcom/google/api/client/util/DateTime;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/google/api/services/drive/model/Comment;->createdTime:Lcom/google/api/client/util/DateTime;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getDeleted()Ljava/lang/Boolean;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/google/api/services/drive/model/Comment;->deleted:Ljava/lang/Boolean;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getHtmlContent()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/google/api/services/drive/model/Comment;->htmlContent:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getId()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/google/api/services/drive/model/Comment;->id:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getKind()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/google/api/services/drive/model/Comment;->kind:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getModifiedTime()Lcom/google/api/client/util/DateTime;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/google/api/services/drive/model/Comment;->modifiedTime:Lcom/google/api/client/util/DateTime;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getQuotedFileContent()Lcom/google/api/services/drive/model/Comment$QuotedFileContent;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/google/api/services/drive/model/Comment;->quotedFileContent:Lcom/google/api/services/drive/model/Comment$QuotedFileContent;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getReplies()Ljava/util/List;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Lcom/google/api/services/drive/model/Reply;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object p0, p0, Lcom/google/api/services/drive/model/Comment;->replies:Ljava/util/List;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getResolved()Ljava/lang/Boolean;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/google/api/services/drive/model/Comment;->resolved:Ljava/lang/Boolean;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public bridge synthetic set(Ljava/lang/String;Ljava/lang/Object;)Lcom/google/api/client/json/GenericJson;
+    .locals 0
+
+    .line 9
+    invoke-virtual {p0, p1, p2}, Lcom/google/api/services/drive/model/Comment;->set(Ljava/lang/String;Ljava/lang/Object;)Lcom/google/api/services/drive/model/Comment;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic set(Ljava/lang/String;Ljava/lang/Object;)Lcom/google/api/client/util/GenericData;
+    .locals 0
+
+    .line 8
+    invoke-virtual {p0, p1, p2}, Lcom/google/api/services/drive/model/Comment;->set(Ljava/lang/String;Ljava/lang/Object;)Lcom/google/api/services/drive/model/Comment;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public set(Ljava/lang/String;Ljava/lang/Object;)Lcom/google/api/services/drive/model/Comment;
+    .locals 0
+
+    .line 1
+    invoke-super {p0, p1, p2}, Lcom/google/api/client/json/GenericJson;->set(Ljava/lang/String;Ljava/lang/Object;)Lcom/google/api/client/json/GenericJson;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    check-cast p0, Lcom/google/api/services/drive/model/Comment;
+
+    .line 6
+    .line 7
+    return-object p0
+.end method
+
+.method public setAnchor(Ljava/lang/String;)Lcom/google/api/services/drive/model/Comment;
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/google/api/services/drive/model/Comment;->anchor:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public setAuthor(Lcom/google/api/services/drive/model/User;)Lcom/google/api/services/drive/model/Comment;
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/google/api/services/drive/model/Comment;->author:Lcom/google/api/services/drive/model/User;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public setContent(Ljava/lang/String;)Lcom/google/api/services/drive/model/Comment;
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/google/api/services/drive/model/Comment;->content:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public setCreatedTime(Lcom/google/api/client/util/DateTime;)Lcom/google/api/services/drive/model/Comment;
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/google/api/services/drive/model/Comment;->createdTime:Lcom/google/api/client/util/DateTime;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public setDeleted(Ljava/lang/Boolean;)Lcom/google/api/services/drive/model/Comment;
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/google/api/services/drive/model/Comment;->deleted:Ljava/lang/Boolean;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public setHtmlContent(Ljava/lang/String;)Lcom/google/api/services/drive/model/Comment;
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/google/api/services/drive/model/Comment;->htmlContent:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public setId(Ljava/lang/String;)Lcom/google/api/services/drive/model/Comment;
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/google/api/services/drive/model/Comment;->id:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public setKind(Ljava/lang/String;)Lcom/google/api/services/drive/model/Comment;
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/google/api/services/drive/model/Comment;->kind:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public setModifiedTime(Lcom/google/api/client/util/DateTime;)Lcom/google/api/services/drive/model/Comment;
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/google/api/services/drive/model/Comment;->modifiedTime:Lcom/google/api/client/util/DateTime;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public setQuotedFileContent(Lcom/google/api/services/drive/model/Comment$QuotedFileContent;)Lcom/google/api/services/drive/model/Comment;
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/google/api/services/drive/model/Comment;->quotedFileContent:Lcom/google/api/services/drive/model/Comment$QuotedFileContent;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public setReplies(Ljava/util/List;)Lcom/google/api/services/drive/model/Comment;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Lcom/google/api/services/drive/model/Reply;",
+            ">;)",
+            "Lcom/google/api/services/drive/model/Comment;"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Lcom/google/api/services/drive/model/Comment;->replies:Ljava/util/List;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public setResolved(Ljava/lang/Boolean;)Lcom/google/api/services/drive/model/Comment;
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/google/api/services/drive/model/Comment;->resolved:Ljava/lang/Boolean;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
