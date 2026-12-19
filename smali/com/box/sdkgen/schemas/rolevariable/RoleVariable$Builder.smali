@@ -1,0 +1,239 @@
+.class public Lcom/box/sdkgen/schemas/rolevariable/RoleVariable$Builder;
+.super Lcom/box/sdkgen/internal/NullableFieldTracker;
+.source "r8-map-id-27266958bb3a0ff8ac6af0c3ea3bc8f6e793c63e560793c90e5081cf836804d2"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/box/sdkgen/schemas/rolevariable/RoleVariable;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "Builder"
+.end annotation
+
+
+# instance fields
+.field protected type:Lcom/box/sdkgen/serialization/json/EnumWrapper;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/box/sdkgen/serialization/json/EnumWrapper<",
+            "Lcom/box/sdkgen/schemas/rolevariable/RoleVariableTypeField;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field protected variableType:Lcom/box/sdkgen/serialization/json/EnumWrapper;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/box/sdkgen/serialization/json/EnumWrapper<",
+            "Lcom/box/sdkgen/schemas/rolevariable/RoleVariableVariableTypeField;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field protected final variableValue:Lcom/box/sdkgen/serialization/json/EnumWrapper;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/box/sdkgen/serialization/json/EnumWrapper<",
+            "Lcom/box/sdkgen/schemas/rolevariable/RoleVariableVariableValueField;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Lcom/box/sdkgen/schemas/rolevariable/RoleVariableVariableValueField;)V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Lcom/box/sdkgen/internal/NullableFieldTracker;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Lcom/box/sdkgen/serialization/json/EnumWrapper;
+
+    .line 5
+    .line 6
+    invoke-direct {v0, p1}, Lcom/box/sdkgen/serialization/json/EnumWrapper;-><init>(Ljava/lang/Enum;)V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Lcom/box/sdkgen/schemas/rolevariable/RoleVariable$Builder;->variableValue:Lcom/box/sdkgen/serialization/json/EnumWrapper;
+
+    .line 10
+    .line 11
+    return-void
+.end method
+
+.method public constructor <init>(Lcom/box/sdkgen/serialization/json/EnumWrapper;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/box/sdkgen/serialization/json/EnumWrapper<",
+            "Lcom/box/sdkgen/schemas/rolevariable/RoleVariableVariableValueField;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 12
+    invoke-direct {p0}, Lcom/box/sdkgen/internal/NullableFieldTracker;-><init>()V
+
+    .line 13
+    iput-object p1, p0, Lcom/box/sdkgen/schemas/rolevariable/RoleVariable$Builder;->variableValue:Lcom/box/sdkgen/serialization/json/EnumWrapper;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public build()Lcom/box/sdkgen/schemas/rolevariable/RoleVariable;
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/box/sdkgen/schemas/rolevariable/RoleVariable$Builder;->type:Lcom/box/sdkgen/serialization/json/EnumWrapper;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    new-instance v0, Lcom/box/sdkgen/serialization/json/EnumWrapper;
+
+    .line 6
+    .line 7
+    sget-object v1, Lcom/box/sdkgen/schemas/rolevariable/RoleVariableTypeField;->VARIABLE:Lcom/box/sdkgen/schemas/rolevariable/RoleVariableTypeField;
+
+    .line 8
+    .line 9
+    invoke-direct {v0, v1}, Lcom/box/sdkgen/serialization/json/EnumWrapper;-><init>(Ljava/lang/Enum;)V
+
+    .line 10
+    .line 11
+    .line 12
+    iput-object v0, p0, Lcom/box/sdkgen/schemas/rolevariable/RoleVariable$Builder;->type:Lcom/box/sdkgen/serialization/json/EnumWrapper;
+
+    .line 13
+    .line 14
+    :cond_0
+    iget-object v0, p0, Lcom/box/sdkgen/schemas/rolevariable/RoleVariable$Builder;->variableType:Lcom/box/sdkgen/serialization/json/EnumWrapper;
+
+    .line 15
+    .line 16
+    if-nez v0, :cond_1
+
+    .line 17
+    .line 18
+    new-instance v0, Lcom/box/sdkgen/serialization/json/EnumWrapper;
+
+    .line 19
+    .line 20
+    sget-object v1, Lcom/box/sdkgen/schemas/rolevariable/RoleVariableVariableTypeField;->COLLABORATOR_ROLE:Lcom/box/sdkgen/schemas/rolevariable/RoleVariableVariableTypeField;
+
+    .line 21
+    .line 22
+    invoke-direct {v0, v1}, Lcom/box/sdkgen/serialization/json/EnumWrapper;-><init>(Ljava/lang/Enum;)V
+
+    .line 23
+    .line 24
+    .line 25
+    iput-object v0, p0, Lcom/box/sdkgen/schemas/rolevariable/RoleVariable$Builder;->variableType:Lcom/box/sdkgen/serialization/json/EnumWrapper;
+
+    .line 26
+    .line 27
+    :cond_1
+    new-instance v0, Lcom/box/sdkgen/schemas/rolevariable/RoleVariable;
+
+    .line 28
+    .line 29
+    invoke-direct {v0, p0}, Lcom/box/sdkgen/schemas/rolevariable/RoleVariable;-><init>(Lcom/box/sdkgen/schemas/rolevariable/RoleVariable$Builder;)V
+
+    .line 30
+    .line 31
+    .line 32
+    return-object v0
+.end method
+
+.method public type(Lcom/box/sdkgen/schemas/rolevariable/RoleVariableTypeField;)Lcom/box/sdkgen/schemas/rolevariable/RoleVariable$Builder;
+    .locals 1
+
+    .line 1
+    new-instance v0, Lcom/box/sdkgen/serialization/json/EnumWrapper;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p1}, Lcom/box/sdkgen/serialization/json/EnumWrapper;-><init>(Ljava/lang/Enum;)V
+
+    .line 4
+    .line 5
+    .line 6
+    iput-object v0, p0, Lcom/box/sdkgen/schemas/rolevariable/RoleVariable$Builder;->type:Lcom/box/sdkgen/serialization/json/EnumWrapper;
+
+    .line 7
+    .line 8
+    return-object p0
+.end method
+
+.method public type(Lcom/box/sdkgen/serialization/json/EnumWrapper;)Lcom/box/sdkgen/schemas/rolevariable/RoleVariable$Builder;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/box/sdkgen/serialization/json/EnumWrapper<",
+            "Lcom/box/sdkgen/schemas/rolevariable/RoleVariableTypeField;",
+            ">;)",
+            "Lcom/box/sdkgen/schemas/rolevariable/RoleVariable$Builder;"
+        }
+    .end annotation
+
+    .line 9
+    iput-object p1, p0, Lcom/box/sdkgen/schemas/rolevariable/RoleVariable$Builder;->type:Lcom/box/sdkgen/serialization/json/EnumWrapper;
+
+    return-object p0
+.end method
+
+.method public variableType(Lcom/box/sdkgen/schemas/rolevariable/RoleVariableVariableTypeField;)Lcom/box/sdkgen/schemas/rolevariable/RoleVariable$Builder;
+    .locals 1
+
+    .line 1
+    new-instance v0, Lcom/box/sdkgen/serialization/json/EnumWrapper;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p1}, Lcom/box/sdkgen/serialization/json/EnumWrapper;-><init>(Ljava/lang/Enum;)V
+
+    .line 4
+    .line 5
+    .line 6
+    iput-object v0, p0, Lcom/box/sdkgen/schemas/rolevariable/RoleVariable$Builder;->variableType:Lcom/box/sdkgen/serialization/json/EnumWrapper;
+
+    .line 7
+    .line 8
+    return-object p0
+.end method
+
+.method public variableType(Lcom/box/sdkgen/serialization/json/EnumWrapper;)Lcom/box/sdkgen/schemas/rolevariable/RoleVariable$Builder;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/box/sdkgen/serialization/json/EnumWrapper<",
+            "Lcom/box/sdkgen/schemas/rolevariable/RoleVariableVariableTypeField;",
+            ">;)",
+            "Lcom/box/sdkgen/schemas/rolevariable/RoleVariable$Builder;"
+        }
+    .end annotation
+
+    .line 9
+    iput-object p1, p0, Lcom/box/sdkgen/schemas/rolevariable/RoleVariable$Builder;->variableType:Lcom/box/sdkgen/serialization/json/EnumWrapper;
+
+    return-object p0
+.end method

@@ -1,0 +1,49 @@
+.class public final Lk33;
+.super Ljava/lang/Object;
+.source "r8-map-id-27266958bb3a0ff8ac6af0c3ea3bc8f6e793c63e560793c90e5081cf836804d2"
+
+
+# instance fields
+.field public final a:J
+
+.field public final b:Z
+
+.field public final c:J
+
+.field public final d:J
+
+.field public final e:Z
+
+
+# direct methods
+.method public constructor <init>(ZJJZJ)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-wide p2, p0, Lk33;->a:J
+
+    .line 5
+    .line 6
+    iput-boolean p1, p0, Lk33;->b:Z
+
+    .line 7
+    .line 8
+    iput-wide p4, p0, Lk33;->c:J
+
+    .line 9
+    .line 10
+    iput-wide p7, p0, Lk33;->d:J
+
+    .line 11
+    .line 12
+    iput-boolean p6, p0, Lk33;->e:Z
+
+    .line 13
+    .line 14
+    return-void
+.end method
